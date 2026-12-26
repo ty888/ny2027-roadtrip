@@ -21,7 +21,7 @@
   --radius-md: 16px;
   --radius-lg: 22px;
   --shadow-sm: 0 2px 10px rgba(27, 77, 69, 0.05);
-  --shadow-md: 0 8px 28px rgba(27, 77, 69, 0.08);
+  --shadow-md: 0 8px 28px rgba(27, 77, 69, 0.09);
   --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Roboto, sans-serif;
 }
 
@@ -58,7 +58,7 @@ button {
 
 .container {
   width: 100%;
-  max-width: 1120px;
+  max-width: 1140px;
   margin: 0 auto;
   padding: 0 18px;
 }
@@ -101,7 +101,7 @@ button {
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(circle at 85% 18%, rgba(217, 107, 56, 0.24) 0%, transparent 40%),
+    radial-gradient(circle at 86% 18%, rgba(217, 107, 56, 0.24) 0%, transparent 40%),
     radial-gradient(circle at 12% 88%, rgba(255, 255, 255, 0.08) 0%, transparent 38%),
     linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
@@ -129,7 +129,7 @@ button {
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: rgba(250, 248, 245, 0.9);
+  color: rgba(250, 248, 245, 0.92);
 }
 
 .brand-tag .dot {
@@ -165,17 +165,17 @@ button {
 
 .hero-title {
   margin: 0 0 10px;
-  font-size: clamp(28px, 5vw, 42px);
-  line-height: 1.18;
+  font-size: clamp(26px, 4.8vw, 40px);
+  line-height: 1.2;
   font-weight: 800;
   letter-spacing: -0.02em;
 }
 
 .hero-subtitle {
   margin: 0 0 18px;
-  font-size: clamp(14px, 2.3vw, 17px);
-  color: rgba(250, 248, 245, 0.86);
-  max-width: 720px;
+  font-size: clamp(14px, 2.2vw, 16.5px);
+  color: rgba(250, 248, 245, 0.88);
+  max-width: 780px;
 }
 
 .pill-row {
@@ -198,15 +198,15 @@ button {
 }
 
 .pill-warn {
-  background: rgba(217, 107, 56, 0.3);
-  border-color: rgba(255, 194, 158, 0.45);
+  background: rgba(217, 107, 56, 0.32);
+  border-color: rgba(255, 194, 158, 0.48);
 }
 
 .diagnosis-card {
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius-md);
-  padding: 15px 18px;
+  padding: 14px 18px;
   backdrop-filter: blur(8px);
 }
 
@@ -229,7 +229,7 @@ button {
 
 .diagnosis-meta {
   font-size: 12.5px;
-  color: rgba(250, 248, 245, 0.82);
+  color: rgba(250, 248, 245, 0.84);
 }
 
 .diagnosis-text {
@@ -244,7 +244,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 248, 245, 0.92);
+  background: rgba(250, 248, 245, 0.93);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -290,12 +290,12 @@ button {
 }
 
 .section-head {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .section-head h2 {
   margin: 0 0 4px;
-  font-size: clamp(21px, 3vw, 26px);
+  font-size: clamp(20px, 3vw, 25px);
   font-weight: 800;
   color: var(--primary);
   letter-spacing: -0.01em;
@@ -307,11 +307,113 @@ button {
   color: var(--text-muted);
 }
 
-/* Plan Tabs */
+/* Compare Table */
+.compare-wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.compare-table thead th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-soft);
+  background: #F6F3EC;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.compare-table tbody tr {
+  cursor: pointer;
+  transition: background 0.16s;
+}
+
+.compare-table tbody tr:hover {
+  background: #F8F5EE;
+}
+
+.compare-table tbody tr.active-row {
+  background: linear-gradient(90deg, #EAF2F0 0%, #F7FAF9 100%);
+}
+
+.compare-table tbody td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #EFEAE0;
+  vertical-align: middle;
+  color: var(--text);
+}
+
+.compare-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.compare-table th.num,
+.compare-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cmp-name {
+  font-weight: 800;
+  color: var(--primary);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.cmp-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 5px;
+}
+
+.cmp-aa {
+  font-weight: 800;
+  color: var(--accent-dark);
+  font-size: 14.5px;
+}
+
+.cmp-zero {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--primary-tint);
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.cmp-one {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--bg-soft);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Plan Tabs (4 plans) */
 .plan-tabs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 11px;
   margin-bottom: 16px;
 }
 
@@ -320,7 +422,7 @@ button {
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
-  padding: 15px 16px;
+  padding: 14px 15px;
   border-radius: var(--radius-md);
   background: var(--bg-card);
   border: 2px solid var(--border);
@@ -335,7 +437,7 @@ button {
 
 .plan-tab.active {
   border-color: var(--primary);
-  background: linear-gradient(180deg, #FFFFFF 0%, #F2F8F6 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F1F7F5 100%);
   box-shadow: var(--shadow-md);
 }
 
@@ -346,6 +448,7 @@ button {
   font-size: 11px;
   font-weight: 700;
   margin-bottom: 7px;
+  white-space: nowrap;
 }
 
 .badge-rec {
@@ -358,19 +461,24 @@ button {
   color: var(--primary);
 }
 
-.badge-hard {
-  background: var(--warn-bg);
-  color: var(--warn-text);
+.badge-warm {
+  background: #FFF1E3;
+  color: #A85413;
+}
+
+.badge-fire {
+  background: #FCEAF0;
+  color: #9E2E57;
 }
 
 .tab-title {
-  font-size: 15.5px;
+  font-size: 15px;
   color: var(--text);
   margin-bottom: 3px;
 }
 
 .tab-sub {
-  font-size: 12.5px;
+  font-size: 12px;
   color: var(--text-muted);
 }
 
@@ -421,7 +529,7 @@ button {
 }
 
 .metric-value {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
   color: var(--primary);
   line-height: 1.25;
@@ -440,7 +548,7 @@ button {
 /* Map Section */
 .map-layout {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: 1.22fr 1fr;
   gap: 18px;
   align-items: start;
 }
@@ -477,7 +585,7 @@ button {
 }
 
 .legend-line.ref-line {
-  border-top: 2px dashed #92A29E;
+  border-top: 2px dashed #99A8A4;
 }
 
 .legend-dot {
@@ -499,25 +607,32 @@ button {
 }
 
 .map-region-label {
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 800;
-  fill: rgba(27, 77, 69, 0.14);
+  fill: rgba(27, 77, 69, 0.12);
   letter-spacing: 0.25em;
   pointer-events: none;
 }
 
 .map-sea-label {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   fill: rgba(27, 77, 69, 0.34);
   letter-spacing: 0.2em;
   pointer-events: none;
 }
 
-.map-micro-label {
+.map-ring-label {
   font-size: 9.5px;
-  fill: #6C7D76;
+  fill: #9A9383;
   font-weight: 600;
+  pointer-events: none;
+}
+
+.map-dir-label {
+  font-size: 10px;
+  font-weight: 700;
+  fill: #6E7D78;
   pointer-events: none;
 }
 
@@ -536,24 +651,24 @@ button {
 }
 
 .city-node-group:hover circle.city-dot {
-  transform: scale(1.25);
+  transform: scale(1.22);
 }
 
 .city-label-bg {
-  fill: rgba(255, 255, 255, 0.86);
+  fill: rgba(255, 255, 255, 0.9);
   rx: 5;
 }
 
 .city-label-text {
-  font-size: 11.5px;
+  font-size: 11.8px;
   font-weight: 700;
-  fill: #243632;
+  fill: #1F322E;
 }
 
 .city-label-text.muted {
-  font-size: 10.5px;
+  font-size: 10.6px;
   font-weight: 500;
-  fill: #6E7E79;
+  fill: #6D7D78;
 }
 
 .city-label-text.selected {
@@ -563,11 +678,11 @@ button {
 .seg-badge-bg {
   fill: #FFFFFF;
   stroke: #D96B38;
-  stroke-width: 1.2;
+  stroke-width: 1.25;
 }
 
 .seg-badge-text {
-  font-size: 9.5px;
+  font-size: 9.6px;
   font-weight: 700;
   fill: #B95324;
 }
@@ -594,7 +709,7 @@ button {
 
 .cd-name {
   margin: 0 0 4px;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 800;
   color: var(--primary);
 }
@@ -610,30 +725,48 @@ button {
   color: var(--primary);
   padding: 6px 11px;
   border-radius: 10px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
   text-align: right;
+  line-height: 1.4;
+}
+
+.cd-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
 }
 
 .cd-score {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 13px;
+  gap: 5px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--accent-dark);
   background: var(--accent-tint);
   padding: 4px 10px;
   border-radius: 999px;
-  margin-bottom: 12px;
+}
+
+.cd-free {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-tint);
+  padding: 4px 10px;
+  border-radius: 999px;
 }
 
 .cd-block {
-  margin-bottom: 13px;
+  margin-bottom: 12px;
 }
 
 .cd-block h4 {
-  margin: 0 0 5px;
+  margin: 0 0 4px;
   font-size: 13px;
   font-weight: 700;
   color: var(--text);
@@ -656,9 +789,10 @@ button {
   border: 1px solid var(--warn-border);
   border-radius: 10px;
   padding: 10px 12px;
-  font-size: 13px;
+  font-size: 12.8px;
   color: var(--warn-text);
   margin-top: 10px;
+  line-height: 1.6;
 }
 
 .cd-actions {
@@ -704,7 +838,7 @@ button {
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
 }
 
 .day-card {
@@ -721,7 +855,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 15px 20px;
+  padding: 14px 20px;
   background: linear-gradient(90deg, #F3F7F5 0%, #FAF8F5 100%);
   border-bottom: 1px solid var(--border);
 }
@@ -748,7 +882,7 @@ button {
 
 .day-title {
   margin: 0;
-  font-size: 17px;
+  font-size: 16.5px;
   font-weight: 800;
   color: var(--text);
 }
@@ -763,10 +897,10 @@ button {
 }
 
 .day-body {
-  padding: 18px 20px;
+  padding: 16px 20px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 13px;
 }
 
 .drive-bar {
@@ -777,7 +911,7 @@ button {
   gap: 10px;
   background: var(--bg-soft);
   border-radius: 12px;
-  padding: 11px 14px;
+  padding: 10px 14px;
   font-size: 13.5px;
 }
 
@@ -835,7 +969,7 @@ button {
 }
 
 .info-box h4 {
-  margin: 0 0 6px;
+  margin: 0 0 5px;
   font-size: 13px;
   font-weight: 700;
   color: var(--primary);
@@ -846,12 +980,6 @@ button {
   font-size: 13.5px;
   color: var(--text);
   line-height: 1.62;
-}
-
-.info-box .sub-note {
-  margin-top: 5px;
-  font-size: 12.5px;
-  color: var(--text-muted);
 }
 
 .info-box.full {
@@ -872,9 +1000,20 @@ button {
   padding: 10px 13px;
   font-size: 13px;
   color: var(--warn-text);
+  line-height: 1.6;
 }
 
-/* Car comparison */
+/* Car Tip & Grid */
+.car-tip-banner {
+  background: var(--primary-tint);
+  border: 1px solid #C8DDD7;
+  color: var(--primary);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  font-size: 13.5px;
+  margin-bottom: 16px;
+}
+
 .car-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -897,7 +1036,7 @@ button {
 
 .car-card-top h3 {
   margin: 6px 0 2px;
-  font-size: 19px;
+  font-size: 18.5px;
   font-weight: 800;
   color: var(--text);
 }
@@ -1271,7 +1410,10 @@ button {
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 960px) {
+  .plan-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .metrics-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1294,8 +1436,14 @@ button {
     padding: 22px 0 26px;
   }
   .plan-tabs {
-    grid-template-columns: 1fr;
-    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .plan-tab {
+    padding: 11px 12px;
+  }
+  .tab-title {
+    font-size: 14px;
   }
   .metrics-grid {
     grid-template-columns: repeat(2, 1fr);
