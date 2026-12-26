@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B4D45" />
+  <meta name="description" content="2027年元旦3天（12月31日晚出发—1月3日早返程）杭州南下双家庭（4大2小，两娃2.5岁）亲子自驾路书与交互预算指南。" />
+  <title>2027元旦 · 杭州南下双家庭亲子自驾路书</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- 顶部 Hero -->
+  <header class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-topbar">
+        <span class="brand-tag">
+          <span class="dot"></span>
+          杭州出发 · 暖冬亲子环线
+        </span>
+        <button id="shareBtn" class="btn-share" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          复制分享链接
+        </button>
+      </div>
+
+      <h1 class="hero-title">2027 元旦南下自驾路书</h1>
+      <p class="hero-subtitle">顺时针走完山海与温泉 · 专为两个 2.5 岁宝宝定制的午睡节奏与双家庭 AA 指南</p>
+
+      <div class="pill-row">
+        <span class="pill">🗓 12/31 晚 — 1/3 早</span>
+        <span class="pill">👨‍👩‍👧 ×2 4大2小（2.5岁）</span>
+        <span class="pill">🏛 1/1—1/3 放假不调休</span>
+        <span class="pill pill-warn">💰 元旦高速不免费</span>
+      </div>
+
+      <div class="diagnosis-card">
+        <div class="diagnosis-head">
+          <span class="diagnosis-badge">原图环线实测诊断</span>
+          <span class="diagnosis-meta">杭州 → 丽水 → 福州 → 泉州/厦门 → 三明 → 武夷山 → 上饶 → 衢州 → 杭州</span>
+        </div>
+        <p class="diagnosis-text">
+          截图手绘的顺时针大环线全程约 <strong>1,800–2,000 km</strong>、纯车程 <strong>21–25 小时</strong>（带两个 2.5 岁娃每 2 小时休整 + 吃饭 + 节假日车流，实际路上约 28–32 小时）。结合「12/31 晚出发、1/3 早返程」的时间窗口，强走全环等于每天坐车 7–8 小时。下方为您保留<strong>同款顺时针南下西归走向</strong>，提供 3 套梯度方案一键切换拍板。
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 快捷锚点条 -->
+  <nav class="quick-nav" aria-label="页面导航">
+    <div class="container quick-nav-inner">
+      <a href="#plans">路线方案</a>
+      <a href="#map-section">交互地图</a>
+      <a href="#itinerary">逐日行程</a>
+      <a href="#car-budget">选车与预算</a>
+      <a href="#checklist">带娃清单</a>
+      <a href="#pitfalls">避坑贴士</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- 方案切换区 -->
+    <section id="plans" class="section">
+      <div class="section-head">
+        <h2>选择一套心仪方案</h2>
+        <p>点击切换后，地图、逐日行程、里程与 AA 预算将同步更新</p>
+      </div>
+
+      <div class="plan-tabs" role="tablist" aria-label="路线方案切换">
+        <button class="plan-tab active" role="tab" aria-selected="true" data-plan="A" type="button">
+          <span class="tab-badge badge-rec">强烈推荐</span>
+          <strong class="tab-title">方案 A · 福州温泉 + 武夷山</strong>
+          <span class="tab-sub">同款顺时针小环线 · 1,450 km</span>
+        </button>
+        <button class="plan-tab" role="tab" aria-selected="false" data-plan="B" type="button">
+          <span class="tab-badge badge-easy">极致轻松</span>
+          <strong class="tab-title">方案 B · 泰顺温泉 + 葛仙村</strong>
+          <span class="tab-sub">不累娃慢游环线 · 1,060 km</span>
+        </button>
+        <button class="plan-tab" role="tab" aria-selected="false" data-plan="C" type="button">
+          <span class="tab-badge badge-hard">硬核对照</span>
+          <strong class="tab-title">方案 C · 福州 + 泉州深探</strong>
+          <span class="tab-sub">原图大环线压缩版 · 1,800 km</span>
+        </button>
+      </div>
+
+      <div id="planSummaryBanner" class="plan-banner"></div>
+
+      <div id="metricsGrid" class="metrics-grid"></div>
+    </section>
+
+    <!-- 交互式 SVG 地图 -->
+    <section id="map-section" class="section">
+      <div class="section-head">
+        <h2>交互式浙闽赣路线地图</h2>
+        <p>淡色虚线为原截图大环线参考，高亮实线为当前方案；点击地图城市查看 1 月气温与遛娃攻略</p>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-card">
+          <div class="map-legend">
+            <span><i class="legend-line active-line"></i> 当前方案</span>
+            <span><i class="legend-line ref-line"></i> 原图参考</span>
+            <span><i class="legend-dot sleep-dot"></i> 过夜点</span>
+          </div>
+          <svg id="routeMapSvg" class="route-svg" viewBox="0 0 600 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="浙闽赣自驾路线示意图">
+            <defs>
+              <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#E4EFF0" />
+                <stop offset="100%" stop-color="#D4E5E7" />
+              </linearGradient>
+              <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F6F2E9" />
+                <stop offset="100%" stop-color="#EFE8DA" />
+              </linearGradient>
+              <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B4D45" flood-opacity="0.16" />
+              </filter>
+              <marker id="arrowActive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D96B38" />
+              </marker>
+            </defs>
+
+            <!-- 海域背景 -->
+            <rect x="0" y="0" width="600" height="660" rx="18" fill="url(#seaGrad)" />
+
+            <!-- 大陆示意轮廓（浙闽赣东部） -->
+            <path d="M 0 0 L 455 0 Q 470 50 480 80 Q 465 110 495 140 Q 528 180 515 245 Q 498 295 495 340 Q 485 385 492 425 Q 470 465 462 505 Q 445 545 405 578 Q 360 618 295 645 Q 250 658 210 660 L 0 660 Z" fill="url(#landGrad)" stroke="#C9C0AE" stroke-width="1.5" />
+
+            <!-- 省界示意虚线 -->
+            <path d="M 165 120 Q 225 180 235 235 Q 245 270 280 295 Q 335 330 405 350 Q 445 362 490 368" fill="none" stroke="#CFC7B6" stroke-width="1.4" stroke-dasharray="5 5" />
+            <path d="M 235 235 Q 220 315 215 390 Q 190 465 155 560 Q 138 605 118 660" fill="none" stroke="#CFC7B6" stroke-width="1.4" stroke-dasharray="5 5" />
+
+            <!-- 省份与海域水印标签 -->
+            <text x="330" y="135" class="map-region-label">浙 江</text>
+            <text x="105" y="340" class="map-region-label">江 西</text>
+            <text x="325" y="455" class="map-region-label">福 建</text>
+            <text x="485" y="560" class="map-sea-label" transform="rotate(-38 485 560)">台湾海峡</text>
+            <text x="530" y="290" class="map-sea-label">东 海</text>
+
+            <!-- 武夷山脉示意 -->
+            <g class="map-mountain" opacity="0.55">
+              <path d="M 165 395 L 178 372 L 191 395 M 176 420 L 189 398 L 202 420 M 155 442 L 169 421 L 182 442" fill="none" stroke="#8FA095" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="148" y="460" class="map-micro-label">武夷山脉</text>
+            </g>
+
+            <!-- 指北针 -->
+            <g transform="translate(548, 48)">
+              <circle cx="0" cy="0" r="18" fill="rgba(255,255,255,0.75)" stroke="#C7D2CF" />
+              <path d="M 0 -11 L 4 2 L 0 0 L -4 2 Z" fill="#1B4D45" />
+              <path d="M 0 11 L 4 -2 L 0 0 L -4 -2 Z" fill="#C7D2CF" />
+              <text x="0" y="-14" text-anchor="middle" font-size="8" font-weight="700" fill="#1B4D45"></text>
+              <text x="0" y="27" text-anchor="middle" font-size="9" font-weight="700" fill="#5D716C">N</text>
+            </g>
+
+            <!-- 动态图层：原图参考线、当前路线、路段标签、城市节点 -->
+            <g id="svgRefRoute"></g>
+            <g id="svgActiveRoute"></g>
+            <g id="svgSegBadges"></g>
+            <g id="svgCityNodes"></g>
+          </svg>
+        </div>
+
+        <aside id="cityDetailCard" class="city-detail-card" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- 逐日详细时间轴 -->
+    <section id="itinerary" class="section">
+      <div class="section-head">
+        <h2>逐日详细时间轴</h2>
+        <p>精准卡位 2.5 岁宝宝「夜间入睡 / 午睡行车」窗口，含大人与宝宝双份点菜建议及高德一键导航</p>
+      </div>
+
+      <div id="itineraryTimeline" class="timeline"></div>
+    </section>
+
+    <!-- 车辆对比与预算计算器 -->
+    <section id="car-budget" class="section">
+      <div class="section-head">
+        <h2>1 辆车 vs 2 辆车 & 双家庭 AA 预算</h2>
+        <p>硬约束：4大2小 = 6座 + 2个安全座椅 + 2辆折叠婴儿车 + 2个24/26寸箱 + 冬季厚衣与温泉包</p>
+      </div>
+
+      <div class="car-grid">
+        <!-- 2 辆家用车卡片 -->
+        <article class="car-card recommended">
+          <div class="car-card-top">
+            <span class="car-tag tag-green">强烈推荐</span>
+            <h3>开 2 辆家用车</h3>
+            <p class="car-sub">各自开自家车 · 2大1小 / 车</p>
+          </div>
+          <div class="seat-diagram-wrap">
+            <svg viewBox="0 0 320 124" class="seat-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两辆5座家用车座位布局图">
+              <!-- 左车 -->
+              <g transform="translate(8, 8)">
+                <rect x="0" y="0" width="142" height="108" rx="14" fill="#F2F7F5" stroke="#1B4D45" stroke-width="1.5" />
+                <text x="71" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#1B4D45">A 车（家庭 1）</text>
+                <rect x="20" y="25" width="44" height="24" rx="5" fill="#1B4D45" />
+                <text x="42" y="41" text-anchor="middle" font-size="9.5" fill="#fff">爸爸驾</text>
+                <rect x="78" y="25" width="44" height="24" rx="5" fill="#E3ECE9" stroke="#9BB3AC" />
+                <text x="100" y="41" text-anchor="middle" font-size="9.5" fill="#35514B">零食包</text>
+                <rect x="20" y="57" width="44" height="24" rx="5" fill="#D96B38" />
+                <text x="42" y="73" text-anchor="middle" font-size="9" fill="#fff">安全座椅</text>
+                <rect x="78" y="57" width="44" height="24" rx="5" fill="#2F6D62" />
+                <text x="100" y="73" text-anchor="middle" font-size="9.5" fill="#fff">妈妈陪</text>
+                <rect x="16" y="88" width="110" height="14" rx="4" fill="#D8E5E1" />
+                <text x="71" y="98" text-anchor="middle" font-size="8.5" fill="#2A4C45">宽敞后备箱：婴儿车 + 行李箱</text>
+              </g>
+              <!-- 右车 -->
+              <g transform="translate(170, 8)">
+                <rect x="0" y="0" width="142" height="108" rx="14" fill="#F2F7F5" stroke="#1B4D45" stroke-width="1.5" />
+                <text x="71" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#1B4D45">B 车（家庭 2）</text>
+                <rect x="20" y="25" width="44" height="24" rx="5" fill="#1B4D45" />
+                <text x="42" y="41" text-anchor="middle" font-size="9.5" fill="#fff">爸爸驾</text>
+                <rect x="78" y="25" width="44" height="24" rx="5" fill="#E3ECE9" stroke="#9BB3AC" />
+                <text x="100" y="41" text-anchor="middle" font-size="9.5" fill="#35514B">水壶尿布</text>
+                <rect x="20" y="57" width="44" height="24" rx="5" fill="#D96B38" />
+                <text x="42" y="73" text-anchor="middle" font-size="9" fill="#fff">安全座椅</text>
+                <rect x="78" y="57" width="44" height="24" rx="5" fill="#2F6D62" />
+                <text x="100" y="73" text-anchor="middle" font-size="9.5" fill="#fff">妈妈陪</text>
+                <rect x="16" y="88" width="110" height="14" rx="4" fill="#D8E5E1" />
+                <text x="71" y="98" text-anchor="middle" font-size="8.5" fill="#2A4C45">宽敞后备箱：婴儿车 + 行李箱</text>
+              </g>
+            </svg>
+          </div>
+          <ul class="car-list good">
+            <li>每家后排空间充裕，宝宝可舒展不挤脚</li>
+            <li>2 辆婴儿车、冬季厚衣、零食箱零压力</li>
+            <li>喂奶、换尿布、午睡各自灵活，互不传染哭闹</li>
+            <li>配一对对讲机 + 高德组队导航，前后照应超有趣</li>
+          </ul>
+          <p class="car-note">⚠ 缺点：两位爸爸全程独立驾驶，过路费与油/电费需算两份；建议每 2 小时同步停服务区。</p>
+        </article>
+
+        <!-- 1 辆 7 座 MPV 卡片 -->
+        <article class="car-card">
+          <div class="car-card-top">
+            <span class="car-tag tag-amber">仅限大 MPV</span>
+            <h3>只开 1 辆 7 座大 MPV</h3>
+            <p class="car-sub">GL8 / 腾势 D9 / 岚图梦想家 / MEGA / 极氪 009</p>
+          </div>
+          <div class="seat-diagram-wrap">
+            <svg viewBox="0 0 320 124" class="seat-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一辆全尺寸7座MPV座位布局图">
+              <g transform="translate(22, 4)">
+                <rect x="0" y="0" width="276" height="116" rx="14" fill="#FCF6F2" stroke="#D96B38" stroke-width="1.5" />
+                <text x="138" y="15" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A64B20">全尺寸 7 座大 MPV（2-2-3 布局 · 车头朝上）</text>
+                <!-- 第一排 -->
+                <text x="20" y="34" font-size="8.5" font-weight="700" fill="#7B624E">1排</text>
+                <rect x="44" y="21" width="90" height="20" rx="5" fill="#1B4D45" />
+                <text x="89" y="34" text-anchor="middle" font-size="8.8" fill="#fff">爸爸 A（主驾）</text>
+                <rect x="142" y="21" width="90" height="20" rx="5" fill="#2F6D62" />
+                <text x="187" y="34" text-anchor="middle" font-size="8.8" fill="#fff">爸爸 B（副驾/换驾）</text>
+                <!-- 第二排 -->
+                <text x="20" y="59" font-size="8.5" font-weight="700" fill="#7B624E">2排</text>
+                <rect x="44" y="46" width="90" height="20" rx="5" fill="#D96B38" />
+                <text x="89" y="59" text-anchor="middle" font-size="8.8" fill="#fff">宝宝 1 · 安全座椅</text>
+                <rect x="142" y="46" width="90" height="20" rx="5" fill="#D96B38" />
+                <text x="187" y="59" text-anchor="middle" font-size="8.8" fill="#fff">宝宝 2 · 安全座椅</text>
+                <!-- 第三排 -->
+                <text x="20" y="84" font-size="8.5" font-weight="700" fill="#7B624E">3排</text>
+                <rect x="44" y="71" width="188" height="20" rx="5" fill="#F4ECE4" stroke="#E0CBB9" />
+                <text x="138" y="84" text-anchor="middle" font-size="8.5" font-weight="600" fill="#5D4432">妈妈 A + 妈妈 B（或各带 1 娃错位坐）</text>
+                <!-- 后备箱 -->
+                <rect x="44" y="96" width="188" height="14" rx="4" fill="#ECD8C7" />
+                <text x="138" y="106" text-anchor="middle" font-size="8" fill="#6F4120">下沉后备箱：竖放 2 箱 + 2 辆伞车</text>
+              </g>
+            </svg>
+          </div>
+          <ul class="car-list ok">
+            <li>两位爸爸轮流换驾，长途体力消耗直接减半</li>
+            <li>全车热热闹闹，两娃互逗打发车程、省一半过路费</li>
+            <li>方案 C（原图深探版）若要硬冲，强烈建议用大 MPV</li>
+          </ul>
+          <p class="car-note danger">🚫 严禁踩坑：切勿用普通 7 座 SUV（汉兰达、理想 L8 等）跑长途！第三排立起后后备箱装不下 2 辆婴儿车+行李，且大人坐三排极易晕车。</p>
+        </article>
+      </div>
+
+      <!-- 交互式预算计算器 -->
+      <div class="budget-card">
+        <div class="budget-controls">
+          <div class="control-group">
+            <span class="control-label">出行车辆模式</span>
+            <div class="seg-control" id="carModeControl">
+              <button type="button" class="seg-btn active" data-car="two">2 辆家用车</button>
+              <button type="button" class="seg-btn" data-car="mpv_own">1 辆自有 MPV</button>
+              <button type="button" class="seg-btn" data-car="mpv_rent">1 辆租大 MPV</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <span class="control-label">动力类型</span>
+            <div class="seg-control" id="fuelModeControl">
+              <button type="button" class="seg-btn active" data-fuel="gas">燃油车</button>
+              <button type="button" class="seg-btn" data-fuel="ev">新能源电车</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="budgetBreakdown" class="budget-body"></div>
+      </div>
+    </section>
+
+    <!-- 2.5 岁带娃清单 -->
+    <section id="checklist" class="section">
+      <div class="section-head checklist-head">
+        <div>
+          <h2>2.5 岁双娃冬季自驾专属清单</h2>
+          <p>勾选状态自动保存在当前手机/浏览器中，出发前对照打包不漏项</p>
+        </div>
+        <button id="resetChecklistBtn" class="btn-outline" type="button">重置勾选</button>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-bar"><div id="checklistProgressBar" class="progress-fill"></div></div>
+        <span id="checklistProgressText" class="progress-text">已完成 0 / 0</span>
+      </div>
+
+      <div id="checklistGrid" class="checklist-grid"></div>
+    </section>
+
+    <!-- 防踩坑贴士 -->
+    <section id="pitfalls" class="section">
+      <div class="section-head">
+        <h2>元旦避坑与应急贴士</h2>
+        <p>提前避开低龄遛娃和节假日自驾的常见坑位</p>
+      </div>
+
+      <div class="pitfall-grid">
+        <article class="pitfall-card">
+          <h3>🌊 为什么元旦不推荐带 2.5 岁去霞浦？</h3>
+          <p>霞浦核心景观是滩涂光影日出日落和礁石赶海。1 月海边仅 8–15℃ 且海风刺骨，泥地与礁石<strong>完全推不了婴儿车</strong>；2.5 岁宝宝看不懂光影又极易吹风感冒，建议等娃 4–5 岁后再安排。</p>
+        </article>
+        <article class="pitfall-card">
+          <h3>⛰️ 1 月武夷山冬日遛娃避坑</h3>
+          <p>武夷山 1 月气温 5–12℃，早晚近冰点。带 2.5 岁娃<strong>放弃爬天游峰</strong>（台阶陡、全程抱娃极累）及吹冷风坐竹筏，重在暖居亲子酒店、逛平坦的武夷宫宋街/茶园慢行。</p>
+        </article>
+        <article class="pitfall-card">
+          <h3>⚡ 新能源电车元旦补能策略</h3>
+          <p>长深/沈海/沪昆主干线元旦服务区超充偶有排队。建议电量 <strong>30% 左右就提前补能</strong>；若导航提示服务区排队，直接就近下高速找县城商超/电网快充站，顺便带娃热腾腾吃顿饭。</p>
+        </article>
+        <article class="pitfall-card">
+          <h3>📻 两车协同与跨温区穿衣</h3>
+          <p>开两辆车务必用<strong>高德地图「组队导航」</strong>并备一对百元对讲机（隧道无信号也能喊话）。穿衣采用「洋葱法」：福州/泉州 10–18℃ 单穿卫衣+防风外套，武夷山/丽水早晚叠加轻羽绒、帽子和围巾。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>2027 元旦杭州南下双家庭自驾路书</strong> · 数据基于常规高速里程与 1 月历史气温整理，出发前请以实时导航与天气预报为准。</p>
+      <p class="footer-note">提示：2027 年元旦（1/1—1/3）高速不免费；贵安/泰顺温泉及三姑度假区建议提前锁房（优先免费取消房型）。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
