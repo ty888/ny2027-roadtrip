@@ -4,562 +4,494 @@
   const CITIES = {
     hangzhou: {
       id: "hangzhou",
-      name: "杭州（出发地）",
-      x: 300,
-      y: 212,
-      lx: 300,
-      ly: 192,
-      anchor: "middle",
+      name: "杭州（出发/返程）",
+      x: 500,
+      y: 108,
+      lx: 482,
+      ly: 94,
+      anchor: "end",
       province: "浙江",
       temp: "2°C ~ 10°C",
       score: 5,
       freePolicy: "出发/返程中心",
       keyword: "杭州",
-      role: "双家庭集合与返程终点",
+      role: "双家庭集合点",
       highlights: [
-        "距离四大精选目的地均在 2–4 小时黄金自驾圈内，真正做到不赶路、不折腾 2.5 岁宝宝。",
-        "12/31 晚吃过晚饭出发刚好卡位宝宝夜间入睡；1/3 中午或下午早早返程到家休整。"
+        "北线走杭新景/徽黄高速直奔婺源、景德镇（约 4–5h）；南线走沪昆 G60 直奔上饶葛仙村（约 4h）。",
+        "若 12/31 晚有空，可提前半晚开 2.5–3h 宿衢州或建德，次日只需再开 1.5–2h 入赣更从容！"
       ],
-      food: "出发前在杭州给娃吃清淡热乎的晚饭，随车备好温水、水果和防漏小零食。",
-      stay: "出发前确认两家安全座椅 ISOFIX 卡扣牢固、油量/电量充足，提前建好高德组队导航。",
+      food: "出发前给宝宝吃清淡热乎饭菜，随车备温水、防漏小零食与推车盖毯。",
+      stay: "提前检查两家安全座椅 ISOFIX 接口、油/电量，并在「畅游景德镇」小程序提前 5 天预约博物馆。",
       tip: "2027 年元旦（1/1—1/3）高速正常收费不免费，按约 ¥0.50/km 预留通行费。"
     },
-    liyang: {
-      id: "liyang",
-      name: "溧阳·天目湖/竹海",
-      x: 152,
-      y: 86,
-      lx: 168,
-      ly: 84,
-      anchor: "start",
-      province: "江苏",
-      temp: "1°C ~ 9°C",
-      score: 5,
-      freePolicy: "2.5 岁几乎全免",
-      keyword: "溧阳天目湖御水温泉",
-      role: "方案 A 核心（0 次换酒店）",
-      highlights: [
-        "南山竹海省力线：网红地面小火车 → 地轨缆车直达鸡鸣村 & 熊猫馆看大熊猫（华丽、星安），不爬吴越弟一峰。",
-        "天目湖山水园：全程坐大游船登龙兴岛（看松鼠、孔雀）+ 中国茶岛童趣园，推婴儿车极其友好。",
-        "御水温泉设专门的卡通儿童温水池；也可两家合订美岕独栋私汤树屋。"
-      ],
-      food: "天目湖砂锅鱼头（实名推荐：天目湖宾馆风味小馆 / 渔宴楼 / 千禧鱼头大酒店；汤奶白不辣，宝宝鱼汤泡饭天花板）+ 溧阳白芹、扎肝、乌米饭。",
-      stay: "两家合订「美岕山野温泉 2 居室独栋私汤树屋」（大人跨年聚会绝配），或「天目湖涵田度假村 / 御水温泉度假酒店」相邻房型。",
-      tip: "免票线：南山竹海大门票 1.4m 以下免（小交通 1.2m 以下免）；天目湖山水园含游船 1.2m 以下免；御水温泉 1.2m 以下免。山里比市区低 3–5℃，备好厚外套和帽围。"
-    },
-    dongqianhu: {
-      id: "dongqianhu",
-      name: "宁波东钱湖/动物园",
-      x: 462,
-      y: 260,
-      lx: 448,
-      ly: 244,
-      anchor: "end",
-      province: "浙江",
-      temp: "4°C ~ 12°C",
-      score: 5,
-      freePolicy: "动物园 1.2m 以下免",
-      keyword: "宁波野生动物园",
-      role: "方案 B 前两晚核心",
-      highlights: [
-        "宁波野生动物园（原雅戈尔动物园）：特色水上观赏游船线（乘船近距离看两岸动物）+ 观光小火车 + 步行投喂羊驼小鹿。",
-        "东钱湖小普陀 / 韩岭老街平路推车、草坪撒欢，雨天室内兜底可选宁波科学探索中心或宁波海洋世界。"
-      ],
-      food: "宁波小海鲜、东钱湖青鱼/湖鲜、韩岭老街现包宁波汤圆与松软米馒头（宝宝超爱）。",
-      stay: "东钱湖「柏悦 / 华茂希尔顿 / 康得思 / 二灵山温泉酒店」（连住 2 晚亲子设施极成熟）。",
-      tip: "⚠ 注意：宁波野生动物园没有私家车自驾车行区，但园区提供观光小火车、特色游船及代步车租赁，推伞车游览很轻松。"
-    },
-    ninghai: {
-      id: "ninghai",
-      name: "宁海森林温泉",
-      x: 452,
-      y: 368,
-      lx: 438,
-      ly: 372,
-      anchor: "end",
-      province: "浙江",
-      temp: "4°C ~ 13°C",
-      score: 4,
-      freePolicy: "温泉 1.1m 以下免",
-      keyword: "宁海森林温泉度假村",
-      role: "方案 B 第 3 晚氧吧温泉",
-      highlights: [
-        "华东顶配天然森林氧吧温泉（天明山森林温泉），深甽镇峡谷松林环绕，负氧离子爆表。",
-        "上午吸氧散步或二刷早汤后返杭仅 2.5–3 小时，极度舒缓。"
-      ],
-      food: "宁海五丰面、宁海麦饼、土鸡煲、清蒸溪鱼/农家炖菜（清淡原味适合宝宝）。",
-      stay: "「宁海森林温泉度假村」或深甽镇周边温泉主题民宿。",
-      tip: "免票线：1.1m（不含）以下免费，2.5 岁宝宝约 90–95cm 可免票。给娃泡 38–40℃ 温水池每次 10–15 分钟，出水立刻披浴巾保暖。"
-    },
-    lishui: {
-      id: "lishui",
-      name: "丽水（中转）",
-      x: 278,
-      y: 362,
-      lx: 263,
-      ly: 366,
-      anchor: "end",
-      province: "浙江",
-      temp: "4°C ~ 13°C",
-      score: 4,
-      freePolicy: "市区免票漫步",
-      keyword: "丽水处州府城",
-      role: "方案 C 12/31 晚落脚点",
-      highlights: [
-        "距杭州约 265 km / 3 小时，12/31 晚抢跑第一段最轻松，宝宝在车上入睡直达酒店。",
-        "若 1/2 想缩短次日返杭车程，也可傍晚提前北上回宿丽水古堰画乡。"
-      ],
-      food: "丽水山耕小炒、缙云烧饼、清淡砂锅粥/小馄饨。",
-      stay: "处州府城或银泰周边中高端连锁酒店（地下车库友好、上高速快）。",
-      tip: "安顿好宝宝睡下后，大人可轻松在房间点宵夜小酌跨年。"
-    },
-    taishun: {
-      id: "taishun",
-      name: "温州泰顺",
-      x: 322,
-      y: 476,
-      lx: 338,
-      ly: 480,
+    quzhou: {
+      id: "quzhou",
+      name: "衢州（中转站）",
+      x: 386,
+      y: 266,
+      lx: 404,
+      ly: 272,
       anchor: "start",
       province: "浙江",
-      temp: "5°C ~ 14°C",
-      score: 5,
-      freePolicy: "小众不拥挤",
-      keyword: "泰顺承天氡泉",
-      role: "方案 C 核心温泉牧场站",
+      temp: "3°C ~ 12°C",
+      score: 4,
+      freePolicy: "美食午饭休整",
+      keyword: "衢州水亭门",
+      role: "上饶线往返黄金休整点",
       highlights: [
-        "一路往南更暖和且元旦极小众！天然「天下第一氡」承天氡泉私汤房安全卫生。",
-        "松垟花开火车乐园（专为低龄打造的网红小火车+城堡滑梯）+ 云岚牧场（大草坪喂小牛）+ 泗溪非遗木拱古廊桥（北涧桥/溪东桥）。"
+        "位于杭州与上饶（葛仙村/望仙谷）正中间，返程下高速休整 1 小时吃午饭、给娃空地放电最舒服。",
+        "水亭门平缓好推车，停车方便；午饭后 13:00 趁娃午睡开最后 2.5–3h 回杭。"
       ],
-      food: "泰顺散养土鸡汤、溪鱼豆腐煲、泰顺土豆饼、婆饼（宝宝友好度拉满）。",
-      stay: "「承天氡泉 / 华东大峡谷温泉度假村」（连住 1/1–1/2，优先预订带私汤房型）。",
-      tip: "浙南山区高速多隧道弯道，驾驶注意控速；高山牧场午后阳光最暖时去，防风帽围带齐。"
+      food: "大人炫：三头一掌（鸭头）、衢州烤饼、炒粉干；宝宝版：不辣蒸蛋、青菜肉丝面/山药排骨汤。",
+      stay: "若 12/31 晚提前抢跑入赣，衢州是极佳的过渡过夜站。",
+      tip: "节假日沪昆 G60 衢州段车流略大，午饭后 13:00 错峰返杭体验更好。"
     },
-    wuyuan: {
-      id: "wuyuan",
+    wunyuzhou: {
+      id: "wunyuzhou",
       name: "婺源·婺女洲",
-      x: 116,
-      y: 368,
-      lx: 116,
-      ly: 392,
+      x: 214,
+      y: 224,
+      lx: 214,
+      ly: 202,
       anchor: "middle",
-      province: "江西",
+      province: "江西上饶",
       temp: "2°C ~ 10°C",
       score: 4,
       freePolicy: "住景区内免门票",
       keyword: "婺源婺女洲度假区",
-      role: "方案 D 烟花跨年核心（0 换宿）",
+      role: "方案 A/D 烟花跨年核心",
       highlights: [
-        "元旦跨年仪式感之王：非遗打铁花 + 抱玉塔元旦主题烟花秀（以景区当日节目单为准）。",
-        "徽市街摇橹船 + 抱玉书肆/皮影戏/鱼灯手作，周边 20 分钟可串游水墨上河或弦高古城。"
+        "非遗打铁花 + 抱玉塔元旦主题烟花秀（以景区当日公告为准），夜游仪式感满分！",
+        "徽市街摇橹船（穿救生衣）+ 抱玉书肆看皮影/做鱼灯，推轻便伞车友好。",
+        "住进景区内酒店，看完烟花步行/接驳车 5 分钟回房哄娃睡觉，免去深夜堵车打车！"
       ],
-      food: "徽州汽糕（软糯香甜宝宝爱吃）、糊豆腐、粉蒸肉、婺源荷包红鲤鱼、土鸡汤。",
-      stay: "务必住景区内：「婺女洲五子登科亲子酒店」或「无梦湖畔酒店 / 故园里酒店」（通常含双人门票，看完烟花步行/接驳车 5 分钟回房睡觉）。",
-      tip: "⚠ 必看提醒：烟花和打铁花声响大且人多，务必给 2.5 岁宝宝戴儿童隔音防噪耳罩，推车站在外围开阔视野处；景区内大型纯室内淘气堡较少，江西 1 月湿冷须备厚羽绒。"
+      food: "大人：荷包红鲤鱼、粉蒸肉、糊豆腐；宝宝不辣：徽州汽糕（软糯香甜）、清炖土鸡汤、蒸蛋。",
+      stay: "推荐住景区内：「五子登科亲子酒店」或「无梦湖畔酒店 / 故园里酒店」（通常含双人门票）。",
+      tip: "⚠ 烟花和打铁花声响非常大且人多，务必给 2.5 岁宝宝戴儿童隔音防噪耳罩，推车站在五显湖外围开阔视野处！"
+    },
+    jingdezhen: {
+      id: "jingdezhen",
+      name: "景德镇（瓷都）",
+      x: 98,
+      y: 174,
+      lx: 98,
+      ly: 204,
+      anchor: "middle",
+      province: "江西",
+      temp: "3°C ~ 11°C",
+      score: 5,
+      freePolicy: "1.2m以下免 · 需预约",
+      keyword: "景德镇中国陶瓷博物馆",
+      role: "方案 A/C 核心室内遛娃",
+      highlights: [
+        "中国陶瓷博物馆（室内暖和！提供免费行李寄存和童车租赁），带娃直奔 6 楼网红「无语佛」。",
+        "陶溪川文创街区路面平整超好推车，夜景灯光有氛围；雕塑瓷厂/三宝村有低龄友好玩泥巴捏陶体验。",
+        "室内御窑博物馆红砖穹顶极出片，江西湿冷/下雨完全不受影响！"
+      ],
+      food: "大人：瓷泥煨鸡、辣椒炒肉、冷粉；宝宝不辣：清汤（小馄饨）、南瓜馅饺子粑、油条包麻糍、不辣牛骨粉。",
+      stay: "陶溪川文创街区 / 陶阳里周边品质亲子酒店（停车方便、夜晚散步即达）。",
+      tip: "⚠ 硬性预约：中国陶瓷博物馆极其抢手！必须提前 5 天在「畅游景德镇」小程序预约，大人和 2.5 岁宝宝都要填信息，未预约无法入馆！"
+    },
+    huangling: {
+      id: "huangling",
+      name: "婺源·篁岭",
+      x: 246,
+      y: 134,
+      lx: 230,
+      ly: 132,
+      anchor: "end",
+      province: "江西上饶",
+      temp: "1°C ~ 9°C",
+      score: 4,
+      freePolicy: "6岁/1.2m以下免大门票",
+      keyword: "婺源篁岭",
+      role: "方案 D 晒秋梯田半日游",
+      highlights: [
+        "距离婺女洲仅约 40 km / 45 分钟，坐索道上山看冬日徽派晒秋、古村云海与天街风貌。",
+        "凭宝宝户口本/身份证享 6 周岁或 1.2m 以下大门票免票（索道优待政策以景区当日公告为准）。"
+      ],
+      food: "徽州土菜、糊豆腐、汽糕、土鸡汤、清明粿。",
+      stay: "建议仍连住婺女洲景区内酒店，减少搬行李。",
+      tip: "⚠ 篁岭天街石阶较多，推车部分路段不便，务必「轻便伞车 + 腰凳/背带」双保险！"
+    },
+    gexiancun: {
+      id: "gexiancun",
+      name: "上饶·葛仙村",
+      x: 132,
+      y: 396,
+      lx: 132,
+      ly: 424,
+      anchor: "middle",
+      province: "江西上饶",
+      temp: "3°C ~ 12°C",
+      score: 5,
+      freePolicy: "6岁/1.2m以下免大门票",
+      keyword: "上饶葛仙村度假区",
+      role: "方案 B 推车0压力仙侠村",
+      highlights: [
+        "距离杭州最近的江西仙侠度假村（沪昆 G60 约 335 km / 4h）！",
+        "全园一马平川，推婴儿车 0 压力！白天雾森仙境、喂超大锦鲤、坐游船、泡温泉，晚上水幕电影+鱼灯巡游+灯光秀。",
+        "连住景区内 2 晚 0 换宿，宝宝困了随时步行回房午睡。"
+      ],
+      food: "大人：铅山烫粉、灯盏粿、上饶鸡腿；宝宝不辣：铅山烫粉免辣版、清炖土鸡汤、炒青菜。",
+      stay: "强烈建议住景区内酒店/客栈（含门票、推车直达）。",
+      tip: "凭宝宝户口本可享 6 周岁或 1.2m 以下免大门票；看夜景鱼灯与水幕秀务必戴好帽子与推车盖毯防湿冷。"
+    },
+    wangxiangu: {
+      id: "wangxiangu",
+      name: "上饶·望仙谷",
+      x: 244,
+      y: 336,
+      lx: 244,
+      ly: 362,
+      anchor: "middle",
+      province: "江西上饶",
+      temp: "3°C ~ 11°C",
+      score: 3,
+      freePolicy: "6岁/1.2m以下免大门票",
+      keyword: "上饶望仙谷",
+      role: "方案 B 可选加玩悬崖夜景",
+      highlights: [
+        "距葛仙村仅 75 km / 1.5 小时，震撼的仙侠风悬崖民宿群与亮灯夜景，大人拍照超绝。",
+        "绝大部分主干步道修缮完善，配合腰凳/背带带娃走一圈不至于太累。"
+      ],
+      food: "上饶烤鸡腿、葛粉丸子、灯盏粿、清汤米粉。",
+      stay: "若 Day 2 加玩望仙谷，可宿望仙谷附近精品民宿，次日直返杭州约 380 km / 4.5h。",
+      tip: "⚠ 峡谷栈道有台阶且晚间人流量很大，2.5 岁宝宝建议优先用腰凳/背带，推车在部分台阶处需折叠。"
     }
   };
 
   const PLANS = {
     A: {
       id: "A",
-      shortName: "方案 A · 溧阳天目湖",
-      badge: "综合首选 · 0换宿",
+      shortName: "方案 A · 婺女洲+景德镇",
+      badge: "综合首选 · 双城",
       badgeClass: "badge-rec",
-      dirAndDrive: "西北 · 约 2h",
-      oneWayTime: "2–2.2h",
-      distance: 430,
-      hotelSwaps: "0 次换宿",
-      hotelSwapsShort: "0 次（连住3晚）",
-      hotelSwapsCls: "cmp-zero",
-      kidHighlight: "小火车地轨看大熊猫 + 游船登岛 + 卡通儿童温泉",
-      adultHighlight: "美岕树屋私汤/涵田湖景 + 砂锅鱼头",
-      freeAndCrowd: "几乎全免 · 适中偏热",
+      driveMeta: "4–4.2h / 860km",
+      oneWayTime: "4–4.2h",
+      distance: 860,
+      hotelSwaps: "1 次换宿",
+      hotelSwapsShort: "1 次（两地各1晚）",
+      hotelSwapsCls: "cmp-one",
+      kidHighlight: "摇橹船 + 烟花打铁花 + 室内无语佛/捏泥巴",
+      adultHighlight: "瓷都美学咖啡 + 烟花古镇 + 美食",
+      indoorAndStroller: "室内 50% · 推车友好",
       kidStars: "★★★★★",
-      kidLabel: "极度省心 · 不搬行李",
+      kidLabel: "动静兼顾 · 最好玩",
       bannerClass: "",
-      bannerHtml: "<strong>综合首选（★★★★★）：</strong>杭州西北长深高速 G25 仅 <strong>2 小时</strong>直达，<strong>3 晚 0 次换酒店</strong>！2.5 岁宝宝既能坐小火车地轨看大熊猫、乘大游船喂动物，还能泡专门的卡通儿童温泉池，而且<strong>南山竹海、天目湖游船、御水温泉几乎全免票</strong>。两家合订独栋树屋或相邻湖景房体验绝佳。",
-      routeNodes: ["hangzhou", "liyang"],
-      sleepNodes: ["liyang"],
-      segLabels: [{ from: "hangzhou", to: "liyang", text: "175km · 2h" }],
-      defaultCity: "liyang",
-      hotelPerNightTotal: 2200, // 两家合计 2 间/独栋树屋参考
-      foodTicketsTotal: 3200, // 4 大 3 天餐饮 + 景区联票（两娃几乎全免）
+      bannerHtml: "<strong>综合首选双城记（★★★★★）：</strong>婺女洲与景德镇相距仅 <strong>80 km / 1.3 小时</strong>！1 天体验江西最震撼的「非遗打铁花 + 抱玉塔烟花 + 摇橹船」，1 天躲进室内占比极高的「中国陶瓷博物馆 + 陶溪川/雕塑瓷厂玩陶泥」，<strong>视觉震撼与室内保暖全都要！</strong>",
+      routeNodes: ["hangzhou", "wunyuzhou", "jingdezhen"],
+      sleepNodes: ["wunyuzhou", "jingdezhen"],
+      segLabels: [
+        { from: "hangzhou", to: "wunyuzhou", text: "360km · 4h" },
+        { from: "wunyuzhou", to: "jingdezhen", text: "80km · 1.3h" }
+      ],
+      defaultCity: "jingdezhen",
+      hotelPerNightTotal: 1750, // 2 间房/晚均价（婺女洲含门票略高、景德镇适中）
+      foodTicketsTotal: 2500, // 4大2小 3天餐饮+少量体验/门票（2.5岁几乎全免）
       days: [
         {
-          pill: "12/31 晚",
+          pill: "Day 1 · 1/1",
           isEve: true,
-          title: "轻松抢跑 · 杭州 → 溧阳（连住第 1 晚）",
-          km: "175 km",
-          time: "约 2–2.2 小时",
-          highway: "长深高速 G25 直达",
+          title: "杭州 → 婺女洲（摇橹船 + 非遗打铁花 + 烟花）",
+          km: "360 km",
+          time: "约 4–4.2 小时",
+          highway: "杭长 / 徽黄高速",
           tags: [
-            { text: "🌙 晚睡入园", cls: "sleep" },
-            { text: "🏠 0 换宿开始", cls: "stroller" }
+            { text: "🎆 元旦烟花重头戏", cls: "" },
+            { text: "🎧 必戴防噪耳罩", cls: "warn" },
+            { text: "🚣 温和摇橹船", cls: "stroller" }
           ],
-          schedule: "19:00 在杭州吃过晚饭出发，宝宝上车不久正好入睡；21:00–21:15 轻松抵达溧阳酒店办理入住。如果是两家合订「美岕 2 居室独栋树屋」，娃睡下后大人正好在私密露台轻松小酌跨年！",
-          food: "杭州出发前吃好晚餐；可自带水果、坚果和小食做跨年夜宵。",
-          hotel: "连住 3 晚免搬行李：①「美岕山野温泉度假村（2 居室独栋私汤树屋）」；②「天目湖涵田度假村」或「御水温泉度假酒店」（成熟亲子设施+温泉）。",
-          navKeyword: "溧阳美岕山野温泉度假村",
-          navLabel: "溧阳温泉度假区",
-          warn: "元旦树屋和御水温泉房型极抢手，务必提前 1–2 周锁定免费取消房型。"
+          schedule: "08:00 杭州出发（中途建德/淳安服务区休整 1 次；若 12/31 晚已提前住建德/衢州，今天仅开 2h！）。12:30 抵婺女洲入住景区内酒店并午休。傍晚推伞车逛徽市街、坐温和摇橹船、抱玉书肆看皮影；20:30 看「非遗打铁花 + 抱玉塔元旦烟花秀」，5 分钟回房哄娃睡觉。",
+          food: "晚餐（婺女洲内）：大人荷包红鲤鱼、粉蒸肉；宝宝不辣：徽州汽糕（软糯香甜）、清炖土鸡汤、蒸蛋。",
+          hotel: "务必住景区内：「五子登科亲子酒店」或「无梦湖畔 / 故园里酒店」（通常含双人门票，随时回房午睡）。",
+          navKeyword: "婺源婺女洲度假区",
+          navLabel: "婺源婺女洲度假区",
+          warn: "烟花和打铁花声响很大且人多，务必站五显湖外围开阔处并给宝宝戴儿童隔音防噪耳罩！节目时间以景区当日公告为准。"
         },
         {
-          pill: "1/1 Day 1",
+          pill: "Day 2 · 1/2",
           isEve: false,
-          title: "南山竹海省力看熊猫 + 傍晚御水温泉",
-          km: "当地约 15 km",
-          time: "车程 15–20 分钟",
-          highway: "景区旅游大道",
+          title: "婺女洲 → 景德镇（中国陶瓷博物馆 + 陶溪川捏泥巴）",
+          km: "80 km",
+          time: "约 1.3 小时",
+          highway: "德婺 / 杭瑞高速",
           tags: [
-            { text: "🐼 熊猫馆必看", cls: "stroller" },
-            { text: "🚂 小火车+地轨", cls: "stroller" },
-            { text: "♨️ 儿童温水泡池", cls: "" }
+            { text: "🏛 室内暖和不怕冷", cls: "stroller" },
+            { text: "📱 提前5天预约", cls: "warn" },
+            { text: "🛒 推车极友好", cls: "stroller" }
           ],
-          schedule: "09:30 抵达南山竹海：坐「网红地面小火车」至寿星广场 → 换乘「地面缆车」直达鸡鸣村 & 熊猫馆看大熊猫（华丽、星安）。午饭后回酒店让宝宝美美午睡；16:00–17:30 去泡「御水温泉」（专属卡通儿童池，水温温和）或酒店私汤。",
-          food: "午餐：竹海牌坊外农家菜（笋干烧肉、清炖土鸡汤、溧阳扎肝）。晚餐：酒店内或戴埠镇清淡家常菜。",
-          hotel: "继续连住原酒店，泡完汤直接裹上浴巾回房睡觉，完全不折腾。",
-          navKeyword: "溧阳南山竹海",
-          navLabel: "南山竹海（熊猫馆）",
-          warn: "省力铁律：带 2.5 岁宝宝坚决放弃爬「吴越弟一峰」！看完熊猫原路乘地轨+小火车返回。儿童免票：大门票 1.4m 以下免，小交通与温泉 1.2m 以下免。"
+          schedule: "09:00 自然醒退房，开车 1.3h 抵景德镇。按预约时段逛「景德镇中国陶瓷博物馆」（室内暖和、有免费童车租赁与行李寄存，直奔 6 楼网红无语佛，约 2–3h）。下午去「雕塑瓷厂 / 陶溪川」带两娃室内捏陶泥/涂色释放天性，傍晚平路推车逛陶溪川灯光夜景！",
+          food: "午餐/晚餐：大人瓷泥煨鸡、辣椒炒肉、冷粉；宝宝不辣：清汤（小馄饨）、南瓜馅饺子粑、油条包麻糍、不辣牛骨粉。",
+          hotel: "陶溪川文创街区 / 陶阳里周边品质亲子酒店（地下车库友好、步行即逛夜市）。",
+          navKeyword: "景德镇中国陶瓷博物馆",
+          navLabel: "中国陶瓷博物馆",
+          warn: "⚠ 硬性预约：陶瓷博物馆必须在「畅游景德镇」小程序提前 5 天抢票，大人和 2.5 岁宝宝都必须添加身份信息预约！"
         },
         {
-          pill: "1/2 Day 2",
+          pill: "Day 3 · 1/3",
           isEve: false,
-          title: "泛舟天目湖山水园 + 砂锅鱼头 + 1号公路兜风",
-          km: "当地约 45 km",
-          time: "单段 20–30 分钟",
-          highway: "溧阳 1 号公路彩虹线",
+          title: "御窑博物馆 / 三宝村慢逛 → 午睡发车返杭",
+          km: "约 410 km",
+          time: "约 4.8–5 小时",
+          highway: "杭瑞 / 杭新景高速返杭",
           tags: [
-            { text: "🚢 游船免爬山", cls: "stroller" },
-            { text: "🛒 推车极友好", cls: "stroller" },
-            { text: "🐟 鱼汤泡饭神菜", cls: "" }
+            { text: "💤 13:00 午睡返程", cls: "sleep" },
+            { text: "🏺 防震装好瓷器", cls: "" }
           ],
-          schedule: "09:30 玩「天目湖山水园」：几乎全程靠大游船串联岛屿！登龙兴岛看松鼠、孔雀，再去中国茶岛童趣园玩木质无动力设施。中午炫正宗天目湖砂锅鱼头。下午趁娃午睡或阳光好，随心车游「溧阳 1 号公路彩虹段 / 方所文化村」，晚间二刷温泉或酒店儿童乐园。",
-          food: "午餐必吃正宗天目湖砂锅鱼头！实名推荐：①「天目湖宾馆·风味小馆」（发源地国宴水准）；②「渔宴楼（天目湖店）」；③「千禧·天目湖鱼头大酒店」。奶白鱼汤拌米饭 2.5 岁宝宝超爱！",
-          hotel: "继续连住原酒店（第 3 晚）。",
-          navKeyword: "天目湖山水园",
-          navLabel: "天目湖山水园",
-          warn: "天目湖山水园含游船票 1.2m 以下儿童免票；遇到岛上少量台阶搭配腰凳/背带会更省力。"
-        },
-        {
-          pill: "1/3 Day 3",
-          isEve: false,
-          title: "睡到自然醒 · 曹山慢逛 · 2h 返杭",
-          km: "约 195 km",
-          time: "约 2 小时",
-          highway: "长深高速 G25 返杭",
-          tags: [
-            { text: "☀️ 不早起不赶路", cls: "stroller" },
-            { text: "🛍 采购白茶/风鹅", cls: "" }
-          ],
-          schedule: "睡到自然醒享用酒店自助早，退房后去「曹山旅游度假区」或田园咖啡馆放松散步，顺便带点溧阳白茶、风鹅作伴手礼。10:30–11:30 启程，午饭前或午后 13:30 前轻松回到杭州家中！",
-          food: "酒店丰盛早餐 + 沿途或回杭州吃午饭（也可在溧阳吃完乌米饭、板栗焖鸡再返程）。",
-          hotel: "下午电量满格在家休息，从容衔接 1/4（周一）上班。",
-          navKeyword: "杭州",
-          navLabel: "返回杭州",
-          warn: ""
+          schedule: "上午逛室内红砖穹顶网红「御窑博物馆」或去「三宝村」喝咖啡淘瓷器伴手礼；中午吃一顿清淡热乎的宝宝餐。12:30–13:00 趁两娃午睡发车返杭，中途黄山/建德服务区休整 1 次，18:00 前稳稳到家。",
+          food: "午餐：清汤面、饺子粑、瓷泥煨鸡、农家炒青菜。",
+          hotel: "当晚回到杭州家中，留足整理时间准备 1/4 上班。",
+          navKeyword: "景德镇御窑博物馆",
+          navLabel: "御窑博物馆（上午）",
+          warn: "返程买回的陶瓷伴手礼务必用气泡膜裹好平放固定，切勿和重行李箱挤压。"
         }
       ]
     },
     B: {
       id: "B",
-      shortName: "方案 B · 宁波+宁海",
-      badge: "动物迷 + 海鲜控",
+      shortName: "方案 B · 上饶葛仙村",
+      badge: "最省力 · 推车0压力",
       badgeClass: "badge-easy",
-      dirAndDrive: "东南 · 约 2h",
-      oneWayTime: "2h（返程2.5–3h）",
-      distance: 480,
-      hotelSwaps: "1 次换宿",
-      hotelSwapsShort: "1 次（2晚+1晚）",
-      hotelSwapsCls: "cmp-one",
-      kidHighlight: "水上动物游船 + 小火车喂羊驼 + 森林大氧吧温泉",
-      adultHighlight: "东钱湖湖景 + 宁波小海鲜大餐",
-      freeAndCrowd: "1.1–1.2m 以下免 · 适中",
+      driveMeta: "4h / 700km",
+      oneWayTime: "约 4h",
+      distance: 700,
+      hotelSwaps: "0 次换宿",
+      hotelSwapsShort: "0 次（连住2晚）",
+      hotelSwapsCls: "cmp-zero",
+      kidHighlight: "全园平路喂大锦鲤 + 雾森游船 + 鱼灯水幕秀",
+      adultHighlight: "距杭州最近 · 可选加玩望仙谷悬崖",
+      indoorAndStroller: "全平路 · 推车 0 压力",
       kidStars: "★★★★★",
-      kidLabel: "动物敏感期最爱 · 车程极短",
+      kidLabel: "最轻松 · 0换宿不搬行李",
       bannerClass: "",
-      bannerHtml: "<strong>动物迷 + 海鲜控首选（★★★★★）：</strong>杭州东南 2 小时直达宁波东钱湖，次日串联华东顶配<strong>宁海森林温泉</strong>。2.5 岁宝宝正处动物高度好奇期，<strong>宁波野生动物园的特色水上游船线 + 观光小火车</strong>会让娃兴奋到尖叫！",
-      routeNodes: ["hangzhou", "dongqianhu", "ninghai"],
-      sleepNodes: ["dongqianhu", "ninghai"],
+      bannerHtml: "<strong>最省力推车友好（★★★★★）：</strong>距杭州最近的江西仙侠村（沪昆 G60 约 <strong>335 km / 4h</strong>）！葛仙村一马平川<strong>推婴儿车 0 压力</strong>，<strong>连住景区内 2 晚 0 换宿</strong>。Day 2 既可彻底放空慢游，也可按精力弹性加玩 <strong>75 km / 1.5h</strong> 外的悬崖夜景<strong>望仙谷</strong>！",
+      routeNodes: ["hangzhou", "quzhou", "gexiancun", "wangxiangu"],
+      sleepNodes: ["gexiancun"],
       segLabels: [
-        { from: "hangzhou", to: "dongqianhu", text: "175km · 2h" },
-        { from: "dongqianhu", to: "ninghai", text: "75km · 1h" }
+        { from: "hangzhou", to: "quzhou", text: "225km · 2.5h" },
+        { from: "quzhou", to: "gexiancun", text: "130km · 1.5h" },
+        { from: "gexiancun", to: "wangxiangu", text: "可选+75km" }
       ],
-      defaultCity: "dongqianhu",
-      hotelPerNightTotal: 1850,
-      foodTicketsTotal: 3400,
+      defaultCity: "gexiancun",
+      hotelPerNightTotal: 1800,
+      foodTicketsTotal: 2300,
       days: [
         {
-          pill: "12/31 晚",
+          pill: "Day 1 · 1/1",
           isEve: true,
-          title: "东南轻松出发 · 杭州 → 宁波东钱湖",
-          km: "175 km",
-          time: "约 2 小时",
-          highway: "杭甬高速 G92",
+          title: "杭州 → 上饶葛仙村（喂锦鲤 + 鱼灯水幕秀）",
+          km: "335 km",
+          time: "约 4 小时",
+          highway: "沪昆高速 G60",
           tags: [
-            { text: "🌙 晚睡抵达", cls: "sleep" },
-            { text: "🚗 2 小时轻松开", cls: "" }
+            { text: "🛒 推车 0 压力", cls: "stroller" },
+            { text: "🏠 连住 2 晚 0 换宿", cls: "stroller" }
           ],
-          schedule: "19:00 杭州出发，21:00 抵东钱湖湖畔度假酒店入住，轻松开启 2027 元旦之旅。",
-          food: "杭州出发前解决晚餐；带些宝宝夜宵小点。",
-          hotel: "东钱湖推荐连住 2 晚：「柏悦 / 华茂希尔顿 / 康得思 / 二灵山温泉酒店」（亲子配套成熟、带恒温泳池）。",
-          navKeyword: "宁波东钱湖韩岭老街",
-          navLabel: "宁波东钱湖",
-          warn: ""
+          schedule: "08:30 杭州出发（中途衢州服务区休整一次），13:00 抵葛仙村入住景区内部酒店并午休。下午推婴儿车喂超大锦鲤、逛灵宝仙街、看雾森仙境或泡山野温泉；晚上看灯光秀、水幕电影与梦幻鱼灯巡游！",
+          food: "晚餐（葛仙村内）：铅山烫粉（给娃做免辣版）、上饶鸡腿、灯盏粿、清炖土鸡汤。",
+          hotel: "连住 2 晚景区内部酒店/客栈（含门票，宝宝困了随时回房睡觉）。",
+          navKeyword: "上饶葛仙村度假区",
+          navLabel: "上饶葛仙村度假区",
+          warn: "带好宝宝户口本享 6 周岁/1.2m 以下免大门票；推车看夜游请备小盖毯与防风帽。"
         },
         {
-          pill: "1/1 Day 1",
+          pill: "Day 2 · 1/2",
           isEve: false,
-          title: "东钱湖慢时光 · 韩岭老街 / 室内兜底遛娃",
-          km: "当地约 20 km",
-          time: "15–25 分钟",
-          highway: "环湖公路",
+          title: "轻松慢游葛仙村（或弹性加玩悬崖「望仙谷」）",
+          km: "0 km / 可选+75km",
+          time: "全天自由 / +1.5h",
+          highway: "景区内步行（加玩走上饶省道）",
           tags: [
-            { text: "🛒 石板平路好推车", cls: "stroller" },
-            { text: "🦀 海鲜湖鲜盛宴", cls: "" }
+            { text: "😌 A版：彻底放空", cls: "stroller" },
+            { text: "⛰️ B版：加玩望仙谷", cls: "warn" }
           ],
-          schedule: "上午推婴儿车逛「东钱湖小普陀」和「韩岭老街」，阳光晴好就在湖畔草坪铺野餐垫让娃尽情跑跳。下午如果降温或下雨，开车 25 分钟切换「宁波科学探索中心」或「宁波海洋世界」，晚上回酒店恒温泳池玩水。",
-          food: "午餐/晚餐：东钱湖青鱼/湖鲜、宁波小海鲜（清蒸黄鱼、葱油蛏子、白灼虾），老街宁波汤圆和松软米馒头宝宝超爱。",
-          hotel: "继续连住东钱湖酒店（第 2 晚）。",
-          navKeyword: "宁波韩岭老街",
-          navLabel: "韩岭老街 / 东钱湖",
-          warn: "湖边冬季风稍大，草坪活动记得给娃穿防风冲锋衣或轻羽绒并戴好帽子。"
+          schedule: "【轻松 0 换宿版（最推荐）】上午坐缆车看云海或在村里坐游船、体验非遗手工、泡温泉慢度假，晚上二刷灯火夜景。【双谷版（+望仙谷）】13:30 开车 75 km / 1.5h 前往「望仙谷」看震撼悬崖亮灯夜景，晚宿望仙谷附近民宿（次日直返杭州约 380 km / 4.5h）。",
+          food: "午/晚餐：村内土菜馆或望仙谷葛粉丸子、清汤米粉、土鸡煲。",
+          hotel: "继续连住葛仙村景区内（若选双谷版，可住望仙谷山脚民宿）。",
+          navKeyword: "上饶望仙谷",
+          navLabel: "可选 · 上饶望仙谷",
+          warn: "望仙谷峡谷栈道有台阶且晚间人流大，若去望仙谷建议准备腰凳/背带搭配轻便伞车。"
         },
         {
-          pill: "1/2 Day 2",
+          pill: "Day 3 · 1/3",
           isEve: false,
-          title: "宁波野生动物园 → 午睡转场宁海森林温泉",
-          km: "约 95 km",
-          time: "动物园30m + 宁海1h",
-          highway: "甬莞高速 G1523",
+          title: "自然醒返杭 · 衢州美食午饭中转",
+          km: "约 335 km",
+          time: "约 4 小时",
+          highway: "沪昆高速 G60 返杭",
           tags: [
-            { text: "🚢 特色水上游船看动物", cls: "stroller" },
-            { text: "💤 1h 午睡转场", cls: "sleep" },
-            { text: "♨️ 森林大氧吧温泉", cls: "" }
+            { text: "🍜 衢州休整 1h", cls: "" },
+            { text: "💤 13:00 午睡回杭", cls: "sleep" }
           ],
-          schedule: "09:00–13:00 重头戏「宁波野生动物园」！先坐特色水上游船从水上近距离看两岸动物，再乘观光小火车+步行喂羊驼、小鹿。午饭后 14:30 趁娃午睡开 1 小时直达宁海深甽镇，入住并泡「宁海森林温泉」。",
-          food: "动物园内轻简午餐；晚餐在宁海深甽镇或度假村吃地道宁海土菜（土鸡煲、溪鱼、宁海麦饼）。",
-          hotel: "「宁海森林温泉度假村」或深甽镇周边品质温泉民宿（推窗即满山松林）。",
-          navKeyword: "宁波野生动物园",
-          navLabel: "宁波野生动物园",
-          warn: "⚠ 提醒：宁波野生动物园无私家车自驾车行区，园区提供观光小火车、特色游船及代步车租赁。动物园 1.2m 以下免票，宁海森林温泉 1.1m 以下免票。"
-        },
-        {
-          pill: "1/3 Day 3",
-          isEve: false,
-          title: "森林吸氧早汤 · 轻松返程杭州",
-          km: "约 225 km",
-          time: "约 2.5–3 小时",
-          highway: "甬莞 / 杭州湾环线高速",
-          tags: [
-            { text: "🌲 负氧离子满格", cls: "stroller" },
-            { text: "🍜 午饭宁海五丰面", cls: "" }
-          ],
-          schedule: "在森林氧吧自然醒，早餐后沿度假村步道漫步吸氧或二刷早汤。11:00–12:30 吃碗鲜美的宁海五丰面后返杭，约 15:00 左右稳稳到家。",
-          food: "酒店早餐 + 宁海县城/深甽镇五丰面、前童三宝（清淡嫩滑适合宝宝）。",
-          hotel: "下午从容到家洗漱整理。",
-          navKeyword: "杭州",
-          navLabel: "返回杭州",
+          schedule: "睡到自然醒早饭后 10:00–11:00 启程返杭 → 中午在衢州下高速休整 1 小时吃午饭放电 → 13:00 趁宝宝午睡开完最后 2.5–3h，15:30–16:00 轻松回到杭州家中！",
+          food: "午餐（衢州）：大人鸭头、烤饼、炒粉干；宝宝不辣蒸蛋、山药排骨汤、青菜面。",
+          hotel: "早早回家休息收心，全家电量满格。",
+          navKeyword: "衢州水亭门",
+          navLabel: "衢州（午饭中转）",
           warn: ""
         }
       ]
     },
     C: {
       id: "C",
-      shortName: "方案 C · 温州泰顺",
-      badge: "往南避寒 · 小众",
+      shortName: "方案 C · 纯景德镇",
+      badge: "不怕冷 · 雨天无敌",
       badgeClass: "badge-warm",
-      dirAndDrive: "正南 · 3h+2h",
-      oneWayTime: "分段 3h + 2h",
-      distance: 790,
-      hotelSwaps: "1 次换宿",
-      hotelSwapsShort: "1 次（丽水1+泰顺2）",
-      hotelSwapsCls: "cmp-one",
-      kidHighlight: "松垟花开小火车乐园 + 云岚牧场喂小牛 + 氡泉",
-      adultHighlight: "气温更暖 5–14℃ · 人少清静不挤",
-      freeAndCrowd: "小众极清静 · 体感最暖",
-      kidStars: "★★★★☆",
-      kidLabel: "小众童话感 · 往南更暖",
+      driveMeta: "4.8h / 850km",
+      oneWayTime: "4.8–5h",
+      distance: 850,
+      hotelSwaps: "0 次换宿",
+      hotelSwapsShort: "0 次（连住2晚）",
+      hotelSwapsCls: "cmp-zero",
+      kidHighlight: "室内看无语佛 + 捏泥巴涂色 + 平路慢逛",
+      adultHighlight: "室内占比 70% · 淘瓷器吃美食爽翻",
+      indoorAndStroller: "室内 70% · 推车无敌",
+      kidStars: "★★★★★",
+      kidLabel: "最不怕湿冷下雨",
       bannerClass: "",
-      bannerHtml: "<strong>往南避寒 + 小众党首选（★★★★☆）：</strong>如果你还是想「一路往南走、气温更暖、元旦不人挤人」，浙南泰顺就是完美答案！天然「天下第一氡」<strong>承天氡泉</strong> + 低龄专属<strong>松垟花开火车乐园</strong> + 高山<strong>云岚牧场喂小牛</strong>，既有向南旅行的氛围，又比冲福建轻松一大半。",
-      routeNodes: ["hangzhou", "lishui", "taishun"],
-      sleepNodes: ["lishui", "taishun"],
-      segLabels: [
-        { from: "hangzhou", to: "lishui", text: "265km · 3h" },
-        { from: "lishui", to: "taishun", text: "140km · 2h" }
-      ],
-      defaultCity: "taishun",
-      hotelPerNightTotal: 1550,
-      foodTicketsTotal: 2900,
+      bannerHtml: "<strong>最不怕降温下雨（★★★★★）：</strong>江西 1 月湿冷，<strong>纯景德镇室内场馆占比约 70%</strong>！连住 2 晚 <strong>0 换宿不搬行李</strong>，带宝宝看陶瓷博物馆、室内玩陶泥、逛御窑博物馆和陶溪川，大人淘瓷器吃小吃无比惬意。",
+      routeNodes: ["hangzhou", "jingdezhen"],
+      sleepNodes: ["jingdezhen"],
+      segLabels: [{ from: "hangzhou", to: "jingdezhen", text: "410km · 4.8h" }],
+      defaultCity: "jingdezhen",
+      hotelPerNightTotal: 1500,
+      foodTicketsTotal: 2200,
       days: [
         {
-          pill: "12/31 晚",
+          pill: "Day 1 · 1/1",
           isEve: true,
-          title: "往南抢跑 · 杭州 → 丽水（中转第 1 晚）",
-          km: "265 km",
-          time: "约 3 小时",
-          highway: "长深高速 G25",
+          title: "杭州 → 景德镇（陶阳里 + 御窑博物馆）",
+          km: "410 km",
+          time: "约 4.8–5 小时",
+          highway: "杭新景 / 杭瑞高速",
           tags: [
-            { text: "🌙 宝宝晚睡段", cls: "sleep" },
-            { text: "🚗 分段减轻疲劳", cls: "" }
+            { text: "🏛 室内暖和出片", cls: "stroller" },
+            { text: "🏠 连住 2 晚 0 换宿", cls: "stroller" }
           ],
-          schedule: "18:30 吃过晚饭出发，宝宝上车不久入睡，21:30 抵达丽水市区入住，大人轻松外卖跨年。",
-          food: "杭州出发前晚餐；丽水备选缙云烧饼、清淡砂锅粥/馄饨。",
-          hotel: "丽水「处州府城 / 银泰周边」中高端连锁酒店（地下车库友好、上高速快）。",
-          navKeyword: "丽水处州府城",
-          navLabel: "丽水市区",
+          schedule: "08:00 杭州出发（中途建德/黄山服务区午休简餐放电 1h），13:30 抵景德镇办理入住。下午逛「陶阳里 & 御窑博物馆」（室内红砖穹顶暖和又出片，平路推车极友好）。",
+          food: "晚餐：瓷泥煨鸡、清汤（小馄饨）、油条包麻糍、农家小炒。",
+          hotel: "连住 2 晚陶溪川文创街区 / 陶阳里周边品质亲子酒店。",
+          navKeyword: "景德镇御窑博物馆",
+          navLabel: "陶阳里 / 御窑博物馆",
+          warn: "单程约 4.8h 略长，建议中途 2.5h 强制停服务区让宝宝活动喝水。"
+        },
+        {
+          pill: "Day 2 · 1/2",
+          isEve: false,
+          title: "中国陶瓷博物馆 + 雕塑瓷厂捏陶泥 + 陶溪川夜景",
+          km: "当地约 20 km",
+          time: "15–20 分钟",
+          highway: "景德镇市区",
+          tags: [
+            { text: "📱 提前5天预约", cls: "warn" },
+            { text: "🎨 低龄玩泥巴涂色", cls: "stroller" }
+          ],
+          schedule: "上午按预约时间逛「中国陶瓷博物馆」（馆内有免费童车租赁与行李寄存，打卡 6 楼无语佛）。午休后去「雕塑瓷厂 / 陶溪川」找低龄友好手作店带两娃玩陶泥涂色，傍晚平路逛陶溪川文创灯光集市！",
+          food: "午/晚餐：不辣牛骨粉、南瓜馅饺子粑、清蒸鱼、家常炒蛋。",
+          hotel: "继续连住原酒店（第 2 晚）。",
+          navKeyword: "景德镇中国陶瓷博物馆",
+          navLabel: "中国陶瓷博物馆",
+          warn: "⚠ 再次强调：中国陶瓷博物馆必须提前 5 天在「畅游景德镇」小程序预约，大人和 2.5 岁宝宝都要填信息！"
+        },
+        {
+          pill: "Day 3 · 1/3",
+          isEve: false,
+          title: "三宝村咖啡淘瓷 → 午睡发车返杭",
+          km: "约 410 km",
+          time: "约 4.8–5 小时",
+          highway: "杭瑞 / 杭新景高速返杭",
+          tags: [
+            { text: "☕ 大人淘瓷喝咖啡", cls: "" },
+            { text: "💤 13:00 午睡回杭", cls: "sleep" }
+          ],
+          schedule: "上午睡到自然醒，漫步文艺「三宝村」喝咖啡买陶瓷伴手礼，中午吃顿清淡热乎的午饭。12:30–13:00 趁娃午睡出发返杭，17:30–18:00 到家。",
+          food: "早午餐：景德镇特色早餐拌粉/清汤、三宝村简餐。",
+          hotel: "当晚返回杭州家中。",
+          navKeyword: "景德镇三宝村",
+          navLabel: "景德镇三宝村",
           warn: ""
-        },
-        {
-          pill: "1/1 Day 1",
-          isEve: false,
-          title: "小火车乐园 + 云岚牧场 + 承天氡泉",
-          km: "140 km",
-          time: "约 2 小时",
-          highway: "温丽 / 文泰高速",
-          tags: [
-            { text: "🚂 低龄专属乐园", cls: "stroller" },
-            { text: "🐄 高山喂小牛", cls: "" },
-            { text: "♨️ 天下第一氡私汤", cls: "" }
-          ],
-          schedule: "08:30 丽水出发 2h 抵泰顺！上午带娃玩「松垟花开火车乐园」（小火车、城堡滑梯，极度契合 2.5 岁）；午后趁阳光最暖时去「云岚牧场」大草坪喂小牛、看风车；傍晚入住承天氡泉泡私汤。",
-          food: "午餐/晚餐：泰顺散养土鸡汤、溪鱼豆腐煲、泰顺土豆饼、婆饼（清淡鲜美宝宝超爱）。",
-          hotel: "连住 2 晚：「泰顺承天氡泉」或「华东大峡谷温泉度假村」（强烈推荐订私汤房型）。",
-          navKeyword: "泰顺松垟花开火车乐园",
-          navLabel: "松垟花开火车乐园",
-          warn: "浙南高速多隧道弯道请控速；牧场山顶风凉，务必给宝宝戴防风帽。"
-        },
-        {
-          pill: "1/2 Day 2",
-          isEve: false,
-          title: "非遗古廊桥慢漫步 · 慢泡氡泉彻底放空",
-          km: "当地约 35 km",
-          time: "单段 20–30 分钟",
-          highway: "泰顺景观县道",
-          tags: [
-            { text: "🛒 平路古桥散步", cls: "stroller" },
-            { text: "♨️ 全天松弛感", cls: "" }
-          ],
-          schedule: "上午打卡世界非遗「泗溪古廊桥（北涧桥 / 溪东桥）」，平路慢走喂小溪里的鱼；午饭吃一锅热腾腾土鸡汤。下午彻底放空：回酒店午睡、慢泡温泉或玩酒店亲子区（若想次日少开 1.5h，也可傍晚北上回宿丽水古堰画乡）。",
-          food: "泗溪镇农家菜：土鸡煲、农家豆腐、高山时蔬（少盐不辣给娃吃）。",
-          hotel: "继续连住泰顺温泉度假村（或弹性北上住丽水）。",
-          navKeyword: "泰顺北涧桥",
-          navLabel: "泗溪古廊桥（北涧桥）",
-          warn: "泡温泉后注意立刻擦干保暖，别吹到山谷冷风。"
-        },
-        {
-          pill: "1/3 Day 3",
-          isEve: false,
-          title: "睡到自然醒 · 沿丽水/金华休整返杭",
-          km: "约 390 km",
-          time: "约 4.2–4.8 小时",
-          highway: "文泰 / 长深高速 G25 返杭",
-          tags: [
-            { text: "💤 中途午饭放电 1h", cls: "sleep" },
-            { text: "🚗 14:30–15:30 抵杭", cls: "" }
-          ],
-          schedule: "09:00 早饭后退房返杭。约 11:00 在丽水或金华服务区休整午饭放电 1 小时，趁宝宝午睡开完最后 2 小时，稳稳下午回家！",
-          food: "酒店早餐 + 沿途服务区/金华市区简餐（金华酥饼+清淡汤面）。",
-          hotel: "回到杭州家中，从容休整。",
-          navKeyword: "杭州",
-          navLabel: "返回杭州",
-          warn: "若 1/2 晚选择回宿丽水，1/3 返程仅需约 3 小时，更轻松！"
         }
       ]
     },
     D: {
       id: "D",
-      shortName: "方案 D · 婺源婺女洲",
-      badge: "烟花跨年 · 0换宿",
+      shortName: "方案 D · 婺女洲+篁岭",
+      badge: "晒秋烟花 · 0换宿",
       badgeClass: "badge-fire",
-      dirAndDrive: "西南 · 约 4h",
+      driveMeta: "4h / 790km",
       oneWayTime: "4–4.2h",
-      distance: 740,
+      distance: 790,
       hotelSwaps: "0 次换宿",
-      hotelSwapsShort: "0 次（住景区内）",
+      hotelSwapsShort: "0 次（连住婺女洲）",
       hotelSwapsCls: "cmp-zero",
-      kidHighlight: "非遗打铁花 + 抱玉塔烟花秀 + 摇橹船鱼灯",
-      adultHighlight: "跨年仪式感拉满 · 看完 5 分钟回房",
-      freeAndCrowd: "住景区免票 · 热门需抢",
+      kidHighlight: "摇橹船 + 抱玉塔烟花 + 缆车看晒秋云海",
+      adultHighlight: "全程不出县 · 经典徽韵晒秋大片",
+      indoorAndStroller: "篁岭有台阶 · 备腰凳",
       kidStars: "★★★★☆",
-      kidLabel: "仪式感之王 · 须备耳罩",
+      kidLabel: "风景绝美 · 备耳罩腰凳",
       bannerClass: "warn",
-      bannerHtml: "<strong>烟花跨年仪式感之王（★★★★☆）：</strong>杭州西南 4 小时直达江西婺源，<strong>住进景区内 0 换宿、无限次免票进出</strong>！核心王牌是<strong>非遗打铁花 + 抱玉塔元旦主题烟花秀</strong>，看完步行/接驳车 5 分钟回房哄娃睡觉！<strong>提醒：</strong>烟花响亮须给宝宝备防噪耳罩，且江西 1 月湿冷需厚羽绒。",
-      routeNodes: ["hangzhou", "wuyuan"],
-      sleepNodes: ["wuyuan"],
-      segLabels: [{ from: "hangzhou", to: "wuyuan", text: "360km · 4h" }],
-      defaultCity: "wuyuan",
-      hotelPerNightTotal: 1900, // 含双人景区门票，性价比其实不错
-      foodTicketsTotal: 2700, // 门票多已含在景区内酒店套餐
+      bannerHtml: "<strong>徽派晒秋 + 烟花连玩（★★★★☆）：</strong>全程只在婺源县内慢逛，<strong>连住婺女洲景区内 2 晚 0 换宿</strong>！Day 1 看非遗打铁花 + 抱玉塔烟花，Day 2 开车仅 <strong>40 km / 45 分钟</strong>去<strong>篁岭</strong>坐索道看冬日晒秋云海。<strong>提醒：</strong>篁岭天街石阶较多，务必带腰凳/背带 + 防噪耳罩。",
+      routeNodes: ["hangzhou", "wunyuzhou", "huangling"],
+      sleepNodes: ["wunyuzhou"],
+      segLabels: [
+        { from: "hangzhou", to: "wunyuzhou", text: "360km · 4h" },
+        { from: "wunyuzhou", to: "huangling", text: "40km · 45m" }
+      ],
+      defaultCity: "huangling",
+      hotelPerNightTotal: 1900, // 含双人婺女洲门票
+      foodTicketsTotal: 2500, // 含篁岭大人票（2.5岁免大门票）
       days: [
         {
-          pill: "12/31 晚",
+          pill: "Day 1 · 1/1",
           isEve: true,
-          title: "西南抢跑 · 杭州 → 婺女洲（连住第 1 晚）",
+          title: "杭州 → 婺女洲（摇橹船 + 打铁花 + 元旦烟花）",
           km: "360 km",
           time: "约 4–4.2 小时",
           highway: "杭长 / 徽黄高速",
           tags: [
-            { text: "🌙 宝宝车上晚睡", cls: "sleep" },
-            { text: "🏠 景区内免门票", cls: "stroller" }
+            { text: "🎆 抱玉塔烟花秀", cls: "" },
+            { text: "🎧 必戴防噪耳罩", cls: "warn" },
+            { text: "🏠 连住景区内 2 晚", cls: "stroller" }
           ],
-          schedule: "建议 18:00 前吃好饭抢跑出发（宝宝车上晚睡），约 22:00 抵达婺女洲景区内部酒店入住。*备选：若不想开夜车太晚，也可 1/1 早 08:00 出发中午抵达，少住 1 晚更省钱。",
-          food: "杭州出发前晚餐；自备温水与宝宝零食。",
-          hotel: "务必住景区内部：「婺女洲五子登科亲子酒店」或「无梦湖畔酒店 / 故园里酒店」（通常含双人门票，进出极省心）。",
+          schedule: "08:00 杭州出发（中途建德/淳安服务区休整），12:30 抵婺女洲入住景区内酒店午休。傍晚逛徽市街、坐摇橹船、看皮影戏；20:30 看「非遗打铁花 + 抱玉塔烟花秀」，结束后 5 分钟回房睡！",
+          food: "晚餐：徽州汽糕（宝宝爱吃）、糊豆腐、粉蒸肉、荷包红鲤鱼、土鸡汤。",
+          hotel: "连住 2 晚婺女洲景区内（「五子登科亲子酒店」或「无梦湖畔 / 故园里」）。",
           navKeyword: "婺源婺女洲度假区",
           navLabel: "婺源婺女洲度假区",
-          warn: "元旦景区内酒店最抢手，务必提前数周锁定；如遇降温提前确认沿线高速无结冰。"
+          warn: "烟花和打铁花声响很大且人流多，务必给宝宝戴防噪耳罩并站五显湖外围开阔处。"
         },
         {
-          pill: "1/1 Day 1",
+          pill: "Day 2 · 1/2",
           isEve: false,
-          title: "徽市街摇橹船 + 非遗打铁花 & 元旦烟花秀",
-          km: "景区内步行",
-          time: "0 车程",
-          highway: "全园步行 / 接驳车",
+          title: "篁岭索道晒秋云海 → 返回婺女洲暖气房休整",
+          km: "往返约 80 km",
+          time: "单程 45 分钟",
+          highway: "婺源县内景观路",
           tags: [
-            { text: "🎆 烟花打铁花重头戏", cls: "" },
-            { text: "🎧 必戴儿童防噪耳罩", cls: "warn" },
-            { text: "🚣 温和摇橹船", cls: "stroller" }
+            { text: "🚡 索道上山看云海", cls: "" },
+            { text: "👶 石阶多必带腰凳", cls: "warn" }
           ],
-          schedule: "上午睡到自然醒，推伞车逛徽市街、带宝宝坐温和的「摇橹船」（穿好救生衣），去抱玉书肆看皮影戏/体验鱼灯手作；下午回房美美午睡；晚间 20:30–21:30 观看重磅「非遗打铁花 + 抱玉塔元旦烟花秀」，结束后 5 分钟回房睡。",
-          food: "晚餐：徽州汽糕（软糯香甜宝宝超爱）、糊豆腐、粉蒸肉、婺源荷包红鲤鱼、土鸡汤。",
-          hotel: "继续连住景区内酒店（第 2 晚），免除深夜挤大门打车之苦。",
-          navKeyword: "婺源婺女洲抱玉塔",
-          navLabel: "抱玉塔（烟花观赏点）",
-          warn: "⚠ 烟花和打铁花声响非常大且人流密集！务必站在五显湖外围开阔、好撤离的位置，并给 2.5 岁宝宝戴上儿童专用隔音防噪耳罩；表演时间以景区当日公告为准。"
+          schedule: "09:00 退掉早起焦虑，轻松开车 45 分钟抵篁岭游客中心，乘缆车上山看冬日徽派晒秋、梯田云海与天街风貌（约玩 3–4 小时）。午后回婺女洲景区酒店暖气房补觉，傍晚轻松二刷古镇灯火。",
+          food: "午餐（篁岭/山下）：清炖土鸡汤、糊豆腐、清明粿、蒸蛋；晚餐回婺女洲吃小吃。",
+          hotel: "继续连住婺女洲景区内（第 2 晚），免搬行李。",
+          navKeyword: "婺源篁岭",
+          navLabel: "婺源篁岭游客中心",
+          warn: "⚠ 篁岭天街石阶较多，婴儿车上下不便，建议主用腰凳/背带！凭宝宝户口本享 6 周岁或 1.2m 以下大门票免票。"
         },
         {
-          pill: "1/2 Day 2",
+          pill: "Day 3 · 1/3",
           isEve: false,
-          title: "水墨上河 / 弦高古城慢游 + 二刷徽派夜景",
-          km: "当地约 25 km",
-          time: "单程 20 分钟",
-          highway: "婺源景观公路",
-          tags: [
-            { text: "🛒 慢节奏古村", cls: "stroller" },
-            { text: "💤 午后回房补觉", cls: "sleep" }
-          ],
-          schedule: "上午自驾 20 分钟打卡周边平缓古村「水墨上河」或「弦高古城」，中午吃一顿地道农家徽菜；下午回景区酒店暖气房休整午睡，傍晚二刷古镇灯火夜景、小吃街与民俗巡游。",
-          food: "徽州土菜馆：清炖土鸡、清明粿、笋衣烧肉、南瓜糊。",
-          hotel: "继续连住景区内酒店（第 3 晚）。",
-          navKeyword: "婺源水墨上河",
-          navLabel: "水墨上河",
-          warn: "婺女洲纯大型室内淘气堡资源较少，白天遇湿冷天气建议以摇橹船、手作工坊和酒店内休整为主。"
-        },
-        {
-          pill: "1/3 Day 3",
-          isEve: false,
-          title: "早餐后返程杭州 · 建德/淳安中途休整",
+          title: "自然醒早饭后返杭 · 建德/淳安中途休整",
           km: "约 360 km",
           time: "约 4–4.5 小时",
           highway: "徽黄 / 杭长高速返杭",
           tags: [
-            { text: "🍜 建德/淳安服务区休整", cls: "" },
-            { text: "☀️ 14:30 前轻松到家", cls: "" }
+            { text: "🍜 建德/淳安午饭", cls: "" },
+            { text: "☀️ 15:00 前到家", cls: "" }
           ],
-          schedule: "09:00 享用早餐后退房出发，中途在淳安或建德服务区休整午饭放电 45–60 分钟，约 14:30 前稳稳回到杭州。",
-          food: "酒店早餐 + 沿途服务区热汤面/馄饨。",
+          schedule: "09:00–09:30 享用早餐后退房出发，中途在淳安或建德服务区休整午饭放电 1 小时，14:30–15:00 稳稳回到杭州家中。",
+          food: "酒店早餐 + 沿途服务区清淡热汤面/馄饨。",
           hotel: "下午在家休息收心。",
           navKeyword: "杭州",
           navLabel: "返回杭州",
@@ -571,49 +503,49 @@
 
   const CHECKLIST_DATA = [
     {
-      group: "行车安全与低龄推车",
+      group: "证件预约与免票必备",
       items: [
-        { id: "safe-seat", text: "2 个儿童安全座椅（提前检查 ISOFIX 接口与头枕高度）" },
-        { id: "safe-stroller", text: "2 辆轻便折叠伞车 + 腰凳/背带（遇台阶、缆车随时切换）" },
-        { id: "safe-walkie", text: "高德地图组队导航 + 备一对对讲机（两车前后照应）" },
-        { id: "safe-ear", text: "儿童隔音防噪耳罩（选方案 D 看烟花/打铁花必备！）" },
-        { id: "safe-toy", text: "贴纸书、水画本、离线动画/儿歌、防漏零食碗与吸管保温杯" }
+        { id: "doc-book", text: "宝宝户口本/身份证原件（查 6 周岁以下免大门票必带！）" },
+        { id: "doc-jdz", text: "「畅游景德镇」小程序提前 5 天预约陶瓷博物馆（娃也要填！）" },
+        { id: "doc-ticket", text: "大人身份证 + 电子医保卡 + 提前 1–3 天订好望仙谷/葛仙村/篁岭门票" },
+        { id: "doc-hotel", text: "确认景区内酒店（婺女洲/葛仙村）是否已含双人门票与车位" }
       ]
     },
     {
-      group: "冬季保暖洋葱穿衣",
+      group: "推车、听觉与行车安全",
       items: [
-        { id: "cloth-base", text: "纯棉透气保暖内衣 3–4 套（酒店地暖/室内活动方便）" },
-        { id: "cloth-mid", text: "抓绒卫衣 / 针织衫 + 防风冲锋衣外套" },
-        { id: "cloth-down", text: "厚羽绒服（竹海山风、湖畔及婺女洲湿冷夜间必备）" },
-        { id: "cloth-acc", text: "保暖帽、围巾、手套、厚袜与防滑运动鞋（多备 1 双）" }
+        { id: "safe-seat", text: "2 个儿童安全座椅（出发前查 ISOFIX 卡扣与头枕高度）" },
+        { id: "safe-stroller", text: "2 辆轻便折叠伞车 + 腰凳/背带（篁岭/望仙谷台阶切换神器）" },
+        { id: "safe-ear", text: "儿童隔音防噪耳罩（婺女洲/葛仙村看烟花打铁花必备！）" },
+        { id: "safe-walkie", text: "高德地图组队导航 + 一对对讲机（两车前后照应）" },
+        { id: "safe-toy", text: "贴纸书、水画本、离线儿歌动画、防漏零食碗与吸管保温杯" }
       ]
     },
     {
-      group: "温泉玩水与洗护",
+      group: "江西 1 月湿冷保暖穿衣",
       items: [
-        { id: "spa-swim", text: "宝宝泳衣 + 防水纸尿裤（游泳纸尿裤泡汤/恒温泳池必带）" },
-        { id: "spa-robe", text: "连帽大浴巾/斗篷（出水瞬间裹住防山风着凉）" },
-        { id: "spa-cream", text: "高保湿润肤霜 + 唇膏（泡温泉和空调房防干燥）" },
-        { id: "spa-diaper", text: "纸尿裤/拉拉裤（平时 1.2 倍量）、柔纸巾、湿巾、隔尿垫" }
+        { id: "cloth-blanket", text: "推车专用轻便小盖毯（宝宝坐车不动极易着凉，超实用！）" },
+        { id: "cloth-down", text: "厚羽绒服 / 摇粒绒冲锋衣（上饶、婺源山区早晚湿冷必备）" },
+        { id: "cloth-base", text: "纯棉透气保暖内衣 3 套（景德镇室内博物馆/酒店空调房方便穿脱）" },
+        { id: "cloth-acc", text: "保暖帽、围巾、手套、厚袜与防滑鞋（多备 1 双替换）" }
       ]
     },
     {
-      group: "应急药品与证件预约",
+      group: "应急药品与日常洗护",
       items: [
-        { id: "med-temp", text: "耳温枪 + 退热贴 + 美林/泰诺林（谨防温差感冒）" },
-        { id: "med-gi", text: "益生菌、蒙脱石散、口服补液盐（防饮食不适应）" },
-        { id: "med-sea", text: "生理盐水喷鼻剂、创可贴、碘伏棉签、大人晕车贴" },
-        { id: "doc-book", text: "大人身份证 + 宝宝户口本/电子医保卡 + 提前核对联票与私汤房预约" }
+        { id: "med-temp", text: "耳温枪 + 退热贴 + 美林/泰诺林（谨防山区湿冷感冒）" },
+        { id: "med-gi", text: "益生菌、蒙脱石散、口服补液盐（防饮食/微辣肠胃不适应）" },
+        { id: "med-skin", text: "高保湿润肤霜 + 唇膏 + 生理盐水喷鼻剂 + 创可贴" },
+        { id: "med-diaper", text: "纸尿裤/拉拉裤（按平时 1.2 倍量）、柔纸巾、消毒湿巾、便携餐具" }
       ]
     }
   ];
 
-  const STORAGE_KEY = "ny2027_hz_4plans_checklist_v2";
+  const STORAGE_KEY = "ny2027_jx_3d2n_checklist_v3";
 
   let state = {
     plan: "A",
-    city: "liyang",
+    city: "jingdezhen",
     carMode: "two", // two | mpv_own | mpv_rent
     fuelMode: "gas", // gas | ev
     checked: loadChecked()
@@ -632,7 +564,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.checked));
     } catch (_) {
-      // ignore quota errors
+      // ignore storage errors
     }
   }
 
@@ -689,10 +621,10 @@
     // 能耗：燃油约 0.65 元/公里/车；电车约 0.20 元/公里/车
     const unitFuel = fuelMode === "gas" ? 0.65 : 0.2;
     const fuel = Math.round(dist * unitFuel) * cars;
-    // 租大 MPV 元旦 4 天参考 ¥2,800
-    const rental = carMode === "mpv_rent" ? 2800 : 0;
-    // 3 晚 2 间/独栋合计
-    const hotel = plan.hotelPerNightTotal * 3;
+    // 租大 MPV 元旦 3 天参考 ¥2,200
+    const rental = carMode === "mpv_rent" ? 2200 : 0;
+    // 严格按 2 晚 × 2 间房测算
+    const hotel = plan.hotelPerNightTotal * 2;
     const foodTickets = plan.foodTicketsTotal;
 
     const total = toll + fuel + rental + hotel + foodTickets;
@@ -700,7 +632,7 @@
     return { dist, cars, toll, fuel, rental, hotel, foodTickets, total, perFamily };
   }
 
-  function selectPlan(nextPlan, shouldScrollToPlans) {
+  function selectPlan(nextPlan, shouldScroll) {
     if (!PLANS[nextPlan]) return;
     state.plan = nextPlan;
     state.city = PLANS[nextPlan].defaultCity;
@@ -710,7 +642,7 @@
     renderCityDetail();
     renderTimeline();
     renderBudget();
-    if (shouldScrollToPlans) {
+    if (shouldScroll) {
       const target = document.getElementById("plans");
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
@@ -728,11 +660,11 @@
             <span class="cmp-name">${p.shortName}</span>
             <span class="cmp-tag ${p.badgeClass}">${p.badge}</span>
           </td>
-          <td>${p.dirAndDrive}</td>
+          <td>${p.driveMeta}</td>
           <td><span class="${p.hotelSwapsCls}">${p.hotelSwapsShort}</span></td>
           <td>${p.kidHighlight}</td>
           <td>${p.adultHighlight}</td>
-          <td>${p.freeAndCrowd}</td>
+          <td>${p.indoorAndStroller}</td>
           <td class="num"><span class="cmp-aa">${formatRMB(b.perFamily)}</span></td>
         </tr>`;
       })
@@ -754,14 +686,14 @@
     banner.innerHTML = plan.bannerHtml;
 
     const metrics = [
-      { label: "单程驾驶时间", value: plan.oneWayTime, sub: plan.dirAndDrive },
+      { label: "单程参考时间", value: plan.oneWayTime, sub: "杭州出发直达江西" },
       { label: "全程往返里程", value: plan.distance.toLocaleString("zh-CN") + " km", sub: "含当地景区串点" },
       { label: "换酒店次数", value: plan.hotelSwaps, sub: plan.hotelSwapsShort },
       { label: "2.5 岁友好度", value: plan.kidStars, sub: plan.kidLabel },
       {
         label: "每家 AA 预估",
         value: formatRMB(budget.perFamily),
-        sub: state.carMode === "two" ? "按 2 辆家用车测算" : state.carMode === "mpv_own" ? "按 1 辆自有 MPV" : "含租大 MPV ¥2,800",
+        sub: state.carMode === "two" ? "2 晚 · 2 辆家用车" : state.carMode === "mpv_own" ? "2 晚 · 1 辆自有 MPV" : "2 晚 · 含租大 MPV ¥2,200",
         accent: true
       }
     ];
@@ -787,7 +719,7 @@
     const cy = my + dx * bend;
     const path = document.createElementNS(svgNS, "path");
     path.setAttribute("d", `M ${p1.x} ${p1.y} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${p2.x} ${p2.y}`);
-    return { path, cx, cy };
+    return path;
   }
 
   function renderMap() {
@@ -804,18 +736,20 @@
     segGroup.innerHTML = "";
     nodeGroup.innerHTML = "";
 
-    // 1. 其他未选中方案用淡虚线展示
+    // 1. 其他方案用淡虚线展示（去重）
+    const drawnRef = new Set();
     Object.values(PLANS).forEach((p) => {
       if (p.id === state.plan) return;
       for (let i = 0; i < p.routeNodes.length - 1; i++) {
-        const p1 = CITIES[p.routeNodes[i]];
-        const p2 = CITIES[p.routeNodes[i + 1]];
-        const { path } = drawCurvePath(svgNS, p1, p2, 0.08);
+        const key = `${p.routeNodes[i]}-${p.routeNodes[i + 1]}`;
+        if (drawnRef.has(key)) continue;
+        drawnRef.add(key);
+        const path = drawCurvePath(svgNS, CITIES[p.routeNodes[i]], CITIES[p.routeNodes[i + 1]], 0.08);
         path.setAttribute("fill", "none");
-        path.setAttribute("stroke", "#A7B4B0");
+        path.setAttribute("stroke", "#A3B3AD");
         path.setAttribute("stroke-width", "2.2");
         path.setAttribute("stroke-dasharray", "6 6");
-        path.setAttribute("opacity", "0.7");
+        path.setAttribute("opacity", "0.72");
         refGroup.appendChild(path);
       }
     });
@@ -823,9 +757,7 @@
     // 2. 当前选中方案高亮实线+方向箭头
     const route = plan.routeNodes;
     for (let i = 0; i < route.length - 1; i++) {
-      const p1 = CITIES[route[i]];
-      const p2 = CITIES[route[i + 1]];
-      const { path } = drawCurvePath(svgNS, p1, p2, 0.08);
+      const path = drawCurvePath(svgNS, CITIES[route[i]], CITIES[route[i + 1]], 0.08);
       path.setAttribute("fill", "none");
       path.setAttribute("stroke", "#D96B38");
       path.setAttribute("stroke-width", "4");
@@ -840,9 +772,10 @@
       const b = CITIES[sl.to];
       const dx = b.x - a.x;
       const dy = b.y - a.y;
-      const x = (a.x + b.x) / 2 - dy * 0.05;
-      const y = (a.y + b.y) / 2 + dx * 0.05;
-      const w = sl.text.length * 6.2 + 14;
+      const x = (a.x + b.x) / 2 - dy * 0.06;
+      const y = (a.y + b.y) / 2 + dx * 0.06;
+      const cjk = (sl.text.match(/[\u4e00-\u9fa5]/g) || []).length;
+      const w = (sl.text.length - cjk) * 6 + cjk * 10 + 14;
 
       const g = document.createElementNS(svgNS, "g");
       const rect = document.createElementNS(svgNS, "rect");
@@ -865,7 +798,7 @@
       segGroup.appendChild(g);
     });
 
-    // 4. 城市节点（分圆点层与文字层，保证文字绝不被圆点遮挡）
+    // 4. 城市节点（分圆点层与文字层避免遮挡）
     const activeSet = new Set(plan.routeNodes);
     const sleepSet = new Set(plan.sleepNodes);
     const dotLayer = document.createElementNS(svgNS, "g");
@@ -901,7 +834,7 @@
         ring.setAttribute("cx", c.x);
         ring.setAttribute("cy", c.y);
         ring.setAttribute("r", "15");
-        ring.setAttribute("fill", "rgba(217,107,56,0.2)");
+        ring.setAttribute("fill", "rgba(217,107,56,0.22)");
         ring.setAttribute("stroke", "#D96B38");
         ring.setAttribute("stroke-width", "1.6");
         gDot.appendChild(ring);
@@ -960,7 +893,7 @@
   }
 
   function renderCityDetail() {
-    const c = CITIES[state.city] || CITIES.liyang;
+    const c = CITIES[state.city] || CITIES.jingdezhen;
     const stars = "★".repeat(c.score) + "☆".repeat(5 - c.score);
     const card = document.getElementById("cityDetailCard");
 
@@ -986,7 +919,7 @@
       </div>
 
       <div class="cd-block">
-        <h4>🍽 实名美食（大人 + 宝宝）</h4>
+        <h4>🍽 美食指南（大人 + 不辣宝宝菜）</h4>
         <p>${c.food}</p>
       </div>
 
@@ -1038,7 +971,7 @@
               <p>${d.schedule}</p>
             </div>
             <div class="info-box">
-              <h4>🍽 餐饮建议</h4>
+              <h4>🍽 餐饮建议（防辣贴士）</h4>
               <p>${d.food}</p>
             </div>
             <div class="info-box">
@@ -1077,12 +1010,12 @@
         <div class="budget-highlight">
           <div class="bh-label">两家合计总预算（${carDesc} · ${fuelDesc}）</div>
           <div class="bh-value">${formatRMB(b.total)}</div>
-          <div class="bh-sub">${PLANS[state.plan].shortName} · 约 ${b.dist.toLocaleString("zh-CN")} km · 3 晚 2 间/独栋</div>
+          <div class="bh-sub">${PLANS[state.plan].shortName} · 约 ${b.dist.toLocaleString("zh-CN")} km · 2 晚 2 间房</div>
         </div>
         <div class="budget-highlight aa">
           <div class="bh-label">单个家庭 AA 预估（吃住行门票全含）</div>
           <div class="bh-value">${formatRMB(b.perFamily)}</div>
-          <div class="bh-sub">元旦高速不免费，已计入过路费与全行程餐饮</div>
+          <div class="bh-sub">元旦高速不免费，已计入 2 晚住宿与全部餐饮</div>
         </div>
       </div>
 
@@ -1112,27 +1045,27 @@
             b.rental > 0
               ? `<tr>
                   <td>租大 MPV 租金</td>
-                  <td>元旦 4 天参考均价（GL8/腾势 D9 等含基础险）</td>
+                  <td>元旦 3 天参考均价（GL8/腾势 D9 等含基础险）</td>
                   <td class="num">${formatRMB(b.rental)}</td>
                   <td class="num">${formatRMB(b.rental / 2)}</td>
                 </tr>`
               : ""
           }
           <tr>
-            <td>3 晚住宿（2 间/独栋）</td>
-            <td>元旦品质亲子/温泉酒店参考均价（早订更划算）</td>
+            <td>2 晚住宿（2 间）</td>
+            <td>景区内/商圈品质亲子酒店均价（早订更划算）</td>
             <td class="num">${formatRMB(b.hotel)}</td>
             <td class="num">${formatRMB(b.hotel / 2)}</td>
           </tr>
           <tr>
             <td>餐饮 + 门票</td>
-            <td>4 大 2 小 3 天正餐、小吃及大人联票（两娃多免票）</td>
+            <td>4 大 2 小 3 天正餐小吃与大人票（两娃大门票全免）</td>
             <td class="num">${formatRMB(b.foodTickets)}</td>
             <td class="num">${formatRMB(b.foodTickets / 2)}</td>
           </tr>
         </tbody>
       </table>
-      <p class="budget-footnote">注：若方案 D（婺女洲）选择 1/1 早出发少住 1 晚，住宿预算可再减约 ¥1,800–2,000（每家省近 ¥1,000）。</p>
+      <p class="budget-footnote">注：若 12/31 晚选择提前抢跑宿衢州/建德，需额外加 1 晚过渡酒店（2 间约 ¥600–800，每家约 ¥300–400）；方案 B 若加玩望仙谷总里程约 820 km。</p>
     `;
   }
 
@@ -1178,7 +1111,6 @@
     renderChecklist();
   }
 
-  // 事件绑定
   document.getElementById("compareTableBody").addEventListener("click", (e) => {
     const row = e.target.closest("tr[data-select-plan]");
     if (!row) return;
@@ -1228,7 +1160,7 @@
   });
 
   document.getElementById("shareBtn").addEventListener("click", () => {
-    copyText(window.location.href, "已复制路书链接，发给另一家即可投票拍板");
+    copyText(window.location.href, "已复制江西 3 天 2 夜路书链接，可直接发群");
   });
 
   document.body.addEventListener("click", (e) => {

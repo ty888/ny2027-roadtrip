@@ -175,7 +175,7 @@ button {
   margin: 0 0 18px;
   font-size: clamp(14px, 2.2vw, 16.5px);
   color: rgba(250, 248, 245, 0.88);
-  max-width: 780px;
+  max-width: 790px;
 }
 
 .pill-row {
@@ -235,8 +235,8 @@ button {
 .diagnosis-text {
   margin: 0;
   font-size: 13.5px;
-  color: rgba(250, 248, 245, 0.94);
-  line-height: 1.65;
+  color: rgba(250, 248, 245, 0.95);
+  line-height: 1.68;
 }
 
 /* Quick Nav */
@@ -319,7 +319,7 @@ button {
 
 .compare-table {
   width: 100%;
-  min-width: 760px;
+  min-width: 780px;
   border-collapse: collapse;
   font-size: 13.5px;
 }
@@ -548,7 +548,7 @@ button {
 /* Map Section */
 .map-layout {
   display: grid;
-  grid-template-columns: 1.22fr 1fr;
+  grid-template-columns: 1.24fr 1fr;
   gap: 18px;
   align-items: start;
 }
@@ -607,32 +607,24 @@ button {
 }
 
 .map-region-label {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 800;
-  fill: rgba(27, 77, 69, 0.12);
-  letter-spacing: 0.25em;
+  fill: rgba(27, 77, 69, 0.14);
+  letter-spacing: 0.22em;
   pointer-events: none;
 }
 
-.map-sea-label {
-  font-size: 13px;
-  font-weight: 700;
-  fill: rgba(27, 77, 69, 0.34);
-  letter-spacing: 0.2em;
-  pointer-events: none;
-}
-
-.map-ring-label {
+.map-micro-label {
   font-size: 9.5px;
-  fill: #9A9383;
   font-weight: 600;
+  fill: rgba(91, 107, 102, 0.65);
   pointer-events: none;
 }
 
 .map-dir-label {
   font-size: 10px;
   font-weight: 700;
-  fill: #6E7D78;
+  fill: #6D827A;
   pointer-events: none;
 }
 
@@ -655,7 +647,7 @@ button {
 }
 
 .city-label-bg {
-  fill: rgba(255, 255, 255, 0.9);
+  fill: rgba(255, 255, 255, 0.92);
   rx: 5;
 }
 
