@@ -387,25 +387,21 @@ button {
   font-size: 14.5px;
 }
 
-.cmp-zero {
-  display: inline-block;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 12px;
+.cmp-stars {
+  color: #D9822B;
   font-weight: 700;
-  background: var(--primary-tint);
-  color: var(--primary);
+  letter-spacing: 0.04em;
   white-space: nowrap;
 }
 
-.cmp-one {
+.cmp-pill {
   display: inline-block;
   padding: 2px 8px;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
-  background: var(--bg-soft);
-  color: var(--text-muted);
+  background: var(--primary-tint);
+  color: var(--primary);
   white-space: nowrap;
 }
 
@@ -467,8 +463,8 @@ button {
 }
 
 .badge-fire {
-  background: #FCEAF0;
-  color: #9E2E57;
+  background: #E9F0F8;
+  color: #24578A;
 }
 
 .tab-title {
@@ -617,7 +613,7 @@ button {
 .map-micro-label {
   font-size: 9.5px;
   font-weight: 600;
-  fill: rgba(91, 107, 102, 0.65);
+  fill: rgba(91, 107, 102, 0.72);
   pointer-events: none;
 }
 
@@ -1110,6 +1106,12 @@ button {
   margin-bottom: 16px;
 }
 
+.budget-controls-3 {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 0.9fr;
+  gap: 14px;
+}
+
 .control-group {
   display: flex;
   flex-direction: column;
@@ -1134,7 +1136,7 @@ button {
 .seg-btn {
   border: none;
   background: transparent;
-  padding: 7px 13px;
+  padding: 7px 12px;
   border-radius: 9px;
   font-size: 13px;
   font-weight: 600;
@@ -1415,7 +1417,8 @@ button {
   .city-detail-card {
     position: static;
   }
-  .car-grid {
+  .car-grid,
+  .budget-controls-3 {
     grid-template-columns: 1fr;
   }
 }
